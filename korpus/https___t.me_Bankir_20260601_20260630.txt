@@ -1,0 +1,505 @@
+Banklararo to‘lovlarni qabul qilish 20:00 gacha uzaytirildi.
+
+30-iyun: banklararo to‘lovlarni qabul qilish 19:00 gacha uzaytirildi.
+
+1-iyul uchun dollarning rasmiy kursi 12 009,27 so‘m (-51,57 so‘m) hisoblanadi.
+
+Prezident Shavkat Mirziyoyev bugungi yoshlar bilan uchrashuvda bir qancha yangiliklarni e’lon qildi: “Yoshlar mini-franshizasi” dasturi yo‘lga qo‘yiladi. Mahalliy brendlar franshizasini olgan yoshlarga faoliyatini kengaytirish uchun imtiyozli shartlarda yer, kredit hamda 300 mln so‘mgacha foizsiz ssuda ajratiladi. Dastur uchun 500 mlrd so‘m yo‘naltiriladi. Yoshlar tashkil etadigan o‘quv markazlari uchun yer va davlat obyektlari imtiyozli narxda auksionga chiqariladi. Shuningdek, ularga foizsiz bo‘lib to‘lash, kredit foizining 7 foizini qoplash hamda xorijiy o‘quv dasturlari va o‘qituvchilar xarajatining 50 foizigacha kompensatsiya beriladi. Endi “El-yurt umidi” jamg‘armasi orqali nufuzli xorijiy oliygohlarda o‘qish imkoniyati davlat tashkilotlari bilan bir qatorda xususiy sektor buyurtmasi asosida ham taqdim etiladi.
+
+“O‘zbekiston yoshlar ligasi” platformasi ishga tushiriladi. Unda yuqori ball to‘plagan yoshlarga grant, kontrakt chegirmasi, xorijda o‘qish, imtiyozli kredit, davlat xizmati va ipoteka kabi qator imtiyozlar beriladi. Bank-moliya akademiyasi yoshlar tadbirkorligini rivojlantirish bo‘yicha “aql markazi” etib belgilanadi.
+
+Shuningdek, Yoshlar tadbirkorligi jamg‘armasi istiqbolli loyihalarga 5 mlrd so‘mgacha investitsiya kiritadi. “Mening birinchi kompyuterim” dasturi yo‘lga qo‘yiladi. Bunda ehtiyojmand oilalardagi 10 ming nafar yoshga noutbuk xarajatining yarmi qoplanadi, qolgan qismi uchun esa 3 yilgacha foizsiz ssuda beriladi.
+
+Toshkentda eng qimmat va eng arzon uy narxi 8 barobar farq qiladi. Ko‘chmas mulkni baholash milliy markazi iyun oyida Toshkent shahrida ko‘p qavatli uylar narxini tahlil qildi. Poytaxtda uylarning 1 kv metr uchun 7 mln so‘mdan 57 mln so‘mgacha bo‘lmoqda. Narx farqi 8 barobardan ko‘proq. Eng arzon uylarni Bektemir, Yangihayot va Sergeli tumanlarida topish mumkin. Bu yerda 1 xonali uylar narxi o‘rtacha 12 mln so‘mdan boshlanadi. Eng qimmat uylar esa Shayxontohur, Yakkasaroy va Mirobod tumanlarida bo‘lib turibdi.
+
+Ko‘p hududlarda uylar xonasi ko‘paygani sari kv metr uchun narx ham pasayib boradi. Yil boshidan poytaxtda uylarning o‘rtacha narxi 3 foiz atrofida o‘sgan. Markaziy hududlardan narxlar o‘sishi yuqoriroq.
+
+Bir kishini ro‘yxatga olish davlatga 1 444 so‘mga tushdi. Dastlabki hisob-kitoblarga ko‘ra, bir nafar aholini ro‘yxatga olish uchun sarflangan xarajat 0,12 AQSh dollarini tashkil etgan. Shuningdek, aholini ro‘yxatga olish natijasida mamlakat aholisi 810 ming nafarga ko‘proq ekani ma’lum bo‘ldi. Natijada O‘zbekiston aholisi 39 mln nafardan oshdi. Bunda 19 mln 766 ming 166 kishi (50,6 foiz) erkaklar, 19 mln 281 ming 155 kishi (49,4 foiz) ayollardan iborat.
+
+1-iyul kuni amal qiladigan dollar kursi 45–46 so‘m atrofida pasayishi kutilmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 12 060, Ipotekabank – 12 060, O‘zsanoatqurilishbank – 12 050, O‘zmilliybank – 12 050. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Xalq banki – 12 070, Octobank – 12 080, Asia Alliance Bank – 12 085, Hayotbank – 12 100. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+SWIFT dedlaynigacha ikki oydan ham kam vaqt qoldi. Ammo bugungi asosiy savol endi “bank ISO 20022 ga o‘tishga ulguradimi?” Asosiy savol – barcha o‘zgarishlarni xotirjam sinovdan o‘tkazishga ulguradimi? Eng xavfli holat – bank rahbariyati o‘tish jarayoni allaqachon yakunlanganiga ishonadi, chunki xalqaro to‘lovlar odatdagi tartibda amalga oshishda davom etmoqda.
+
+29-avgustdan keyin aynan shu taxmin noto‘g‘ri ekanligi ma’lum bo‘lishi mumkin.
+
+Fido Biznes ekspertlari SWIFT o‘tish davri yakunlangach nimalar o‘zgarishini amaliy nuqtai nazardan tahlil qildi: xalqaro hisob-kitoblarda qanday xatarlar yuzaga kelishi mumkin, nega favqulodda joriy etish rejalashtirilgan loyihaga qaraganda ancha qimmatga tushadi, to‘liq sinov jarayoni amalda qancha vaqt oladi, bankning ISO 20022 ga haqiqatan ham tayyorligini qaysi belgilar ko‘rsatadi. Material axborot texnologiyalari departamentlari rahbarlari, xalqaro hisob-kitoblar bo‘linmalari, operatsion bloklar hamda banklarning raqamli transformatsiya yo‘nalishi mutaxassislari uchun foydali bo‘ladi.
+
+29-iyun: banklararo to‘lovlarni qabul qilish 19:00 gacha uzaytirildi.
+
+30-iyun uchun dollarning rasmiy kursi 12 060,84 so‘m (+51,55 so‘m) hisoblanadi.
+
+“Aloqabank” 2025-yilni 200 mlrd so‘mga yaqin zarar bilan yakunladi. “Aloqabank” 2025-yil yakunlari bo‘yicha Moliyaviy hisobotning xalqaro standartlari (xalqaro standart) hisobotini e’lon qildi. Bank yil davomida 193,9 mlrd so‘m zarar ko‘rgan. Solishtirish uchun 2024-yil “Aloqabank” foydasi 252,9 mlrd so‘m bo‘lgandi. Moliyaviy holat bir yilda qariyb 447 mlrd so‘mga yomonlashgan. Moliyaviy hisobotda keltirishicha, Initial recognition adjustment 21 barobarga ko‘payib, 283,7 mlrd so‘mga yetgan. Bu kreditlar bozor stavkasidan past foizda berilganda yuzaga keladigan zarar sezilarli oshganini bildiradi. Shunga qaramay, BHMS (milliy standart) bo‘yicha bank 2025-yilda 25,1 mlrd so‘m sof foyda olgani qayd etilgan.
+
+“Aloqabank” davlat banki bo‘lgani sabab, turli sohalarda imtiyozli kreditlarni ajratadi. Fitch 2025-yilda yangi davlat vazifalarini olgani sababli endilikda bankni xususiylashtirish imkoniyatiga shubha bilan qaramoqda.
+
+Kredit tarixingizga jiddiy qarang. Kredit tarixi har kimda mavjud bo‘lib, banklar va mikromoliya tashkilotlariga qarz oluvchining qanchalik ishonchli ekanini baholashga yordam beradi. Kredit tarixi yomon bo‘lgan fuqarolar istalgan paytda banklardan qarz olish imkoniyatini yo‘qotadi. Ayrim banklar yoki mikromoliya tashkilotlari garov evaziga bozorga nisbatan ancha yuqori foiz stavkasida qarz berishi mumkin. O‘zbekistonliklarning kredit tarixi “Kredit-axborot tahliliy markazi” kredit byurosi tomonidan doimiy baholab boriladi. Bunda foydalanuvchilar kredit tarixidagi o‘zgarishlarni oylar kesimida ham kuzatib borishi mumkin.
+
+Qarz oluvchilar 0 dan 500 gacha bo‘lgan oraliqdagi skoring ball orqali baholanadi va ushbu oraliq 5 guruhga bo‘linadi: A – a’lo (400-500 ball), B – yaxshi (300-400 ball), C – o‘rtacha (200-300 ball), D – qoniqarli (100-200 ball), E – yomon (0-100 ball).
+
+Kredit tarixini ushbu saytlar orqali tekshirish mumkin: portal.infokredit.uz/reports (xizmat narxi 16 480 so‘m), my.gov.uz orqali (xizmat narxi 14 834 so‘m). Xizmatdan bir yilda bir marta foydalanish bepul. Tayyor hisobotlarni “harakatlar tarixi” bo‘limidan yuklab olish yoki kuzatish mumkin. Skoring ballingizni Kredit axborotlari tahliliy markazi ilovasi orqali har kuni bepul kuzatib borsangiz bo‘ladi. Ilovada boshqa xizmatlar ham taqdim qilinadi. “Ishonchli kafil” – bu orqali foydalanuvchi kafil bo‘lishidan avval qarz oluvchi shaxsning kredit tarixi ma’lumotlarini tekshirishi mumkin. Xizmat narxi 8 240 so‘m. “Kimga kafilman” – bu xizmat orqali foydalanuvchi hozirda kimlarga kafil ekanini ko‘rishi mumkin. Uning narxi 2 060 so‘m.
+
+Shuningdek, “Muddati o‘tgan to‘lovlar” xizmati orqali asosiy qarzdorlik bo‘yicha kechiktirib (90 kundan oshgan) to‘langan to‘lovlar to‘g‘risidagi ma’lumotlarni olish imkoni bor.
+
+Bu xizmat narxi 4 120 so‘m. “Freeze” xizmatidan foydalangan holda kredit tarixi bo‘yicha ma’lumotlaringizni cheklashingiz mumkin. Xizmatning qulayligi haqida bu yerda o‘qing. Ushbu xizmatdan foydalanish uchun hozirda 13 843 so‘m to‘lov qilinadi. Bundan tashqari “kreditga taqiq” xizmati orqali nomingizga kredit olishni cheklab qo‘yishingiz mumkin. Xizmatdan foydalanish bepul.
+
+Qanday qilib kredit tarixini yaxshilash mumkinligini bu yerdan o‘qish mumkin.
+
+30-iyun kuni amal qiladigan dollar kursi 50–51 so‘m atrofida oshishi kutilmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 12 005, Orient Finans bank – 12 000, O‘zsanoatqurilishbank – 12 000, Asakabank – 12 000. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Octobank – 12 040, Aloqabank – 12 050, Tengebank – 12 050, Davr bank – 12 050. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Muammoli kreditlar ko‘payishda davom etmoqda. 1-iyun holatiga ko‘ra, O‘zbekiston banklarida muammoli kreditlar miqdori 23,6 trln so‘mni tashkil qilmoqda. Yil boshidan beri banklarda muammoli kreditlar qariyb 5,6 trln so‘mga ko‘paydi. O‘tgan oyning o‘zida bu ko‘rsatkich 1,7 trln so‘mga ko‘paydi. May oyida qaytarilmayotgan kreditlari eng ko‘p oshgan banklar MKBank (+822 mlrd), Xalq banki (+659 mlrd) va Asakabank (+261 mlrd) bo‘ldi. Kredit portfeliga nisbatan muammoli kreditlar ulushi eng yuqori bank hamon Garant bank bo‘lib turibdi – 13,9 foiz. O‘tgan oyda Madad invest bank muammoli kreditlari kredit portfeliga nisbatan 50 foizdan oshib ketgandi. Bu oyda bank muammoli kreditlar ulushini yana o‘rta darajalarga qaytara oldi.
+
+Biznes soat 18:00 da to‘xtab qolmaydi. Shu sababli ham TBC Biznes orqali har oqshom, rasmiy ish kuni yakunlangach, 1 000 dan ortiq tranzaksiyalar amalga oshiriladi.
+
+Ta’minotchiga to‘lov “yonyaptimi”?
+
+Muhim pul o‘tkazmasini zudlik bilan jo‘natish kerakmi?
+
+TBC Biznes bilan tongni kutishingizga hojat yo‘q.
+
+Pul mablag‘larini o‘tkazing, tushumlarni kuzatib boring va kompaniya moliya ishlarini 24/7 rejimida boshqaring.
+
+Barchasi onlayn, ortiqcha qog‘ozbozliksiz va ish vaqtiga bog‘lanib qolmasdan.
+
+Qo‘shimcha ma’lumot uchun quyidagi raqamga qo‘ng‘iroq qiling: (+998) 78-777-27-07.
+
+Ipoteka krediti olsangiz, 10 mln so‘mgacha sovg‘a yutishingiz mumkin. Agrobankda ipoteka krediti rasmiylashtirgan mijozlar “Orzudagi uy” aksiyasida qatnashish imkoniyatiga ega. Har oy 3 nafar g‘olib aniqlanadi: 1-o‘rin – 10 mln so‘m, 2-o‘rin – 7 mln so‘m, 3-o‘rin – 5 mln so‘m. Sovg‘alar “Chakana.uz” marketpleysida xarid qilish uchun beriladi. Aksiya 25-sentabrgacha davom etadi.
+
+Dollar biroz tushdi. 29-iyun uchun dollarning rasmiy kursi 12 009,29 so‘m (-4,23 so‘m) hisoblanadi.
+
+Banklar 8,5 trln so‘m foyda oldi. 2026-yilning dastlabki 5 oyida sof foydasini 66,7 foizga oshirdi va 8,5 trln so‘mga yetkazdi. Banklar joriy yilda oyiga o‘rtacha 1,7 trln so‘mdan sof foyda olmoqda. May oyida foyda 1,5 trln so‘m bo‘ldi. Yil boshidan beri banklarning foizsiz daromadlari 61,3 foizga sezilarli oshib, 42,8 trln so‘mga yetdi. Foizli daromadlar esa 19,3 foizga ko‘payib, 59,3 trln so‘mni tashkil qildi. Ya’ni banklarda kredit kabi foizli daromadlardan ko‘ra, komissiya va to‘lovlar uchun xizmatlardan olinadigan daromadlar ancha tezroq o‘smoqda. Foizli xarajatlar 23 foizga, foizsiz xarajat 40,8 foizga o‘sdi va mos ravishda 42,6 trln so‘m va 13,3 trln so‘m bo‘ldi.
+
+Foyda keskin o‘sishiga foizsiz daromadlar sezilarli o‘sgani sabab bo‘ldi.
+
+Shuningdek, banklarning rentabellik ko‘rsatkichlari (kapital rentabelligi va aktivlar rentabelligi) ham yaxshilanmoqda. Banklar butun boshli 2025-yilda 15,5 trln so‘m, 2024-yilda 6,6 trln so‘m foyda olgandi. Bu tendensiya bilan navbatdagi rekord qayd etiladi.
+
+100 mln so‘mgacha: Rasmiy daromadi yo‘qlar uchun mikroqarzlar. “Bankir” O‘zbekistondagi banklar tomonidan o‘zini o‘zi band qilgan shaxslar yoki rasmiy daromadi yo‘qlar uchun taqdim etilayotgan mikroqarzlar haqida ma’lumot beradi.
+
+Ipak Yo‘li Banki: miqdori – 100 mln so‘mgacha, foiz stavkasi – 22,9%dan, muddati – 5 yilgacha, qisqa raqam: 1296. InfinBank: miqdori – 300 mln so‘mgacha, foiz stavkasi – 26,99%dan, muddati – 36 oygacha, qisqa raqam: 1214. TBC Bank: miqdori – 100 mln so‘mgacha, foiz stavkasi – 28–49%, muddati – 36 oygacha, qisqa raqam: 1150. Asia Alliance Bank: miqdori – 100 mln so‘mgacha, foiz stavkasi – 21–26%, muddati – 60 oygacha, qisqa raqam: 1270. Biznesni rivojlantirish banki: miqdori – 100 mln so‘mgacha, foiz stavkasi – 25–30%, muddati – 48 oygacha, qisqa raqam: 1254. Ziraat bank: miqdori – 100 mln so‘mgacha, foiz stavkasi – 26–26,5%, muddati – 36 oygacha, qisqa raqam: 1293.
+
+Trastbank: miqdori – 100 mln so‘mgacha, foiz stavkasi – 28–30%, muddati – 36 oygacha, qisqa raqam: 1285. Sanoatqurilishbank: miqdori – 100 mln so‘mgacha, foiz stavkasi – 24%dan, muddati – 48 oygacha, qisqa raqam: 1180. Hamkorbank: miqdori – 100 mln so‘mgacha, foiz stavkasi – 19,9%dan, muddati – 36 oygacha, qisqa raqam: 1256.
+
+Batafsil orqali linkka bosib, banklarning rasmiy saytidan kredit haqida to‘liq ma’lumot olish mumkin. Banklar boshqa turdagi kreditlar ham ajratmoqda.
+
+29-iyun kuni amal qiladigan dollar kursi 8–9 so‘m atrofida pasayishi kutilmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 12 015, MKBank – 12 010, O‘zsanoatqurilishbank – 12 010, Anorbank – 12 005. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Xalq banki – 12 040, Octobank – 12 040, Asakabank – 12 050, Davr bank – 12 050. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Agrobank uy-joy qurilishida, Xalq banki ipotekada yetakchi. Markaziy bank 1-iyun holatiga ko‘ra, banklarning uy-joy va ipoteka bozorini rivojlantirishdagi faollik o‘rinlarini e’lon qildi. Ipoteka krediti ajratishda eng faol banklar: Xalq banki, Milliy bank, Ipoteka bank. Uy-joy qurilishini moliyalashtirishda eng faol banklar: Agrobank, Biznesni rivojlantirish banki, Milliy bank. Bu o‘rinlar banklarning faqat uy-joy va ipoteka bozorini rivojlantirish borasidagi faoliyatini aks ettiradi hamda ularning umumiy moliyaviy barqarorligi yoki faoliyat natijalarini ifodalamaydi.
+
+Dreamland Development’da eksklyuziv narxda atigi 10 ta xonadon! Toshkentda biznes-klass xonadonining har kvadrat metri 9 million so‘mdan. Xonadonni maksimal foyda bilan xarid qiling.
+
+Moody’s O‘zbekiston kredit reytingini ko‘tardi. Moody’s xalqaro reyting agentligi O‘zbekistonning uzoq muddatli suveren kredit reytingini “Ba3”dan “Ba2”gacha oshirdi. Reyting prognozi esa “barqaror” darajada belgilandi. Reyting oshirilishiga davlat boshqaruvi sifati yaxshilangani, iqtisodiy siyosat samaradorligi oshgani va fiskal intizomning mustahkamlangani sabab qilib ko‘rsatilgan. Shunga qaramay, davlat korxonalari va banklarining iqtisodiyotdagi ulushi yuqori ekani, geosiyosiy vaziyat fonida ularni xususiylashtirish qiyin bo‘lishi reytingning oshirilishiga to‘siq bo‘lishi mumkinligi aytilgan. Agentlik UzNIF London fond birjasida birlamchi ommaviy joylashtiruv orqali 700 mln dollarga yaqin mablag‘ jalb qilganini investorlarning O‘zbekistonga qiziqishi ortib borayotganining belgisi deb hisoblaydi. Sal avval Fitch O‘zbekistonning kredit reytingini yaxshilagan edi. Endi katta uchlik agentliklaridan S&P qolmoqda.
+
+Tez orada ular ham yangilik e’lon qilsa kerak.
+
+Agrobank yoshlarga ish va daromad topishda ko‘maklashmoqda. Toshkent viloyati Piskent tumanidagi “Fayzobod” va “Do‘ngqo‘rg‘on” mahallalarida ishsiz yoshlarni kasbga o‘rgatish, tadbirkorlik boshlashi va daromad topishiga ko‘maklashish ishlari Agrobankka biriktirilgan. Bank jamoasi yoshlarga berilgan maishiy texnika va imtiyozli mablag‘lardan qanday foydalanilayotganini ham o‘rgandi. Agrobank jamoasi ulardan amalda qanday foydalanilayotganini o‘rgandi. Ma’lum bo‘lishicha, yoshlar berilgan imkoniyatlar orqali o‘z daromadini yo‘lga qo‘ymoqda.
+
+26-iyun uchun dollarning rasmiy kursi 12 013,52 so‘m (-10,88 so‘m) hisoblanadi.
+
+Apex Life Insurance o‘zining korporativ mijozi – Ipoteka Bank OTP Group xodimlari uchun Wellness Day tadbirini tashkil etdi. Tadbir doirasida ishtirokchilar stretching mashg‘ulotlarida qatnashishdi, psixolog, nutritsiolog va salomatlik bo‘yicha mutaxassislardan maslahat olishdi. Wellness Day kabi tadbirlar Apex Life Insurance uchun sug‘urta nafaqat moliyaviy himoya, balki mijozlar salomatligi va farovonligi haqidagi g‘amxo‘rlik ekanini aks ettiradi. Bugungi kunda Apex Life Insurance 100 dan ortiq tashkilot bilan hamkorlik qilib, korporativ mijozlar uchun salomatlik va moliyaviy himoyaga qaratilgan yechimlarni taqdim etib kelmoqda.
+
+Oltin narxi kuzdan beri ilk marta 4 000 dollardan pasaydi. Oltinning unsiyadagi global narxi 4 000 dollardan pastga tushdi. Bu holat 2025-yil noyabr oyidan beri birinchi marta sodir bo‘ldi. 4 000 dollarlik tarixiy chegara bir oy avval, oktabr oyi boshida zabt etilgandi. Markaziy bank oltin quymalari narxini hozircha sezilarli pasaytirib yubormadi. Quymalar banklarda 1 gr uchun 1 mln 847 ming so‘m atrofida sotilmoqda. Arzonlayotgan oltin O‘zbekiston zaxiralariga ham sezilarli ta’sir qiladi. Hozirda xalqaro zaxiralarning 87 foizi oltindan iborat.
+
+Chery Arrizo 6 Pro sedani yanada qulay shartlarda! Zamonaviy dizayn, innovatsion texnologiyalar va shinam salon har bir manzilga qulay, xavfsiz hamda ko‘tarinki kayfiyatda yetib borishingizni ta’minlaydi. Yangi shartlar: yillik stavka – 0%, boshlang‘ich to‘lov – 36 000 000 so‘mdan. To‘lov miqdori va muddatiga qarab shartlar farq qilishi mumkin. Avtomobil sug‘urtasini rasmiylashtirish majburiy shart hisoblanadi. Batafsil ma’lumot uchun: +998555009055.
+
+Banklarda kreditlarning o‘rtacha foizi qanday bo‘lyapti? Bu hafta banklarda mikroqarzlarning o‘rtacha foizi 0,5 foizga pasayib, 29,1 foizga tushdi. O‘rtacha avtokreditlar esa deyarli o‘zgarmadi va 21,6 foizni tashkil qilmoqda. Ipoteka kreditlari esa 22,2 foizdan, biznes uchun kreditlar esa 22,5 foiz atrofida ajratilmoqda. Eng yuqori foizli mikroqarzlar “Anorbank” va “Tenge bank”da.
+
+Eng arzoni esa “Aloqabank”da.
+
+Eng qimmat avtokreditni o‘rtacha 26 foiz bilan “Hamkorbank” bermoqda. Ipoteka bo‘yicha “Davr bank” 27 foizli kredit bilan eng qimmat bo‘lib turibdi.
+
+26-iyun kuni amal qiladigan dollar kursi 10–11 so‘m atrofida pasayishi kutilmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 12 020, O‘zmilliybank – 12 020, O‘zsanoatqurilishbank – 12 020, Anorbank – 12 020. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Asakabank – 12 060, Hayotbank – 12 060, Orient Finans bank – 12 060, Octobank – 12 060. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+25-iyun uchun dollarning rasmiy kursi 12 024,40 so‘m (+27,36 so‘m) hisoblanadi.
+
+Soliq organlariga P2P o‘tkazmalari haqida ma’lumot berish reja qilinmoqda. Soliq qo‘mitasi yana bir qonun loyihasini jamoatchilik muhokamasiga qo‘ydi. Loyiha bilan jismoniy shaxslarning bank kartasiga oyiga 500 bazaviy hisoblash miqdori miqdorida (hozirda 206 mln so‘m) mablag‘ kelib tushadigan bo‘lsa, soliq organlariga ma’lumot taqdim qilinadi. Shuningdek, o‘zbekistonliklar tomonidan chet el yuridik shaxslariga o‘tkazilgan mablag‘lar haqida ham ma’lumotlar berib boriladi. Loyiha muhokamasida ham, ijtimoiy tarmoqlarda ham bu o‘zgarishlar Konstitutsiyaning 41-moddasiga zid ekani aytilmoqda: “Bank operatsiyalarining, omonatlarning va hisobvaraqlarning sir tutilishi, shuningdek meros huquqi qonun bilan kafolatlanadi”. Muhokama 8-iyulga qadar davom etadi.
+
+Blogix 100 ming dollar sarmoya jalb qildi. Taqdimot loyihasida Blogix platformasi 100 ming dollar investitsiya jalb qilishga erishdi. Startap umumiy 1 mln dollarga baholandi. Bu mablag‘ni Aloqa Ventures, Universalbank va tadbirkor Tamila Qurbonova birgalikda ajratdi. Blogix – blogerlar bilan ishlashni oddiy va qulay qiladigan platforma bo‘lib, allaqachon katta maqsadlarga erishish yo‘lida turibdi. Kompaniya yil oxirigacha yillik aylanmasini 5 mln dollarga chiqarishni reja qilgan. Bu maqsadlar amalga oshadigan bo‘lsa, Aloqa Ventures sarmoyani 500 ming dollargacha ko‘tarishi mumkinligini ma’lum qildi.
+
+Investorlar ishonchi ham loyihaning kelajagi borligini ko‘rsatib turibdi.
+
+Platforma asoschilari yaqin yillarda O‘zbekiston bilan cheklanmasdan, Markaziy Osiyo bozoriga ham chiqishni reja qilgan.
+
+Maqsadlar anchagina yuqori. Biroq, ko‘rsatuvda bu uchun yaxshigina tajribaga ega jamoa ham yig‘ilgani ko‘rsatilgan.
+
+Rejalarning ma’lum bir qismi o‘xshasa ham, platforma muvaffaqiyatli startaplardan biriga aylanishi mumkin.
+
+25-iyun kuni amal qiladigan dollar kursi 7–8 so‘m atrofida oshishi kutilmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Anorbank – 12 015, Infinbank – 12 010, O‘zsanoatqurilishbank – 12 010, O‘zmilliybank – 12 000. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Asakabank – 12 050, Orient Finans bank – 12 050, Xalq banki – 12 060, Hayotbank – 12 060. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Stipendiyalar miqdori ham oshirilmoqda. 2026-yil 1-sentabrdan boshlab davlat oliy ta’lim muassasalarida tahsil olayotgan talabalar stipendiyalari ham 7 foizga oshiriladi. Natijada bazaviy stipendiya miqdori 569 670 so‘mdan 609 547 so‘mga, a’lo bahoga o‘qiydigan talabalar uchun stipendiya esa 683 604 so‘mdan 731 456 so‘mga yetadi.
+
+Bazaviy hisoblash miqdori 440 ming so‘mga yetadi. 2026-yil 1-sentabrdan: mehnatga haq to‘lashning eng kam miqdori – oyiga 1 271 000 so‘mdan 1 360 000 so‘mga, bazaviy hisoblash miqdori – 412 000 so‘mdan 440 000 so‘mga oshirilmoqda. Shuningdek, 1-iyuldan nafaqa miqdori quyidagicha ko‘tarilmoqda: yoshga doir eng kam pensiya miqdori – oyiga 918 ming so‘mdan 983 000 so‘mga, nogironlik pensiyalarining eng kam miqdori – oyiga 1 012 000 so‘mdan 1 083 000 so‘mga, pensiyani hisoblashning bazaviy miqdori – 471 000 so‘mdan 504 000 so‘mga.
+
+2026-yil 1-iyuldan pensiyalar va nafaqalar hamda Ijtimoiy reyestrga kiritilgan oilalarga bolalar nafaqalari va moddiy yordam to‘lovlari miqdorlari 7 foizga oshiriladi – Prezident Farmoni.
+
+24-iyun uchun dollarning rasmiy kursi 12 017,04 so‘m (+26,78 so‘m) hisoblanadi.
+
+2025-yil yakunlariga ko‘ra, Moliyaviy hisobotning xalqaro standartlari hisoboti bo‘yicha “Davr bank” sof foydasi 54,4 foizga o‘sdi va 566,3 mlrd so‘mni tashkil qildi. Sof foyda dollarda 2025-yildagi o‘rtacha kurs (12 575 so‘m) bilan hisoblanganda 45 mln dollar bo‘ldi. Yaqinda Ozarbayjonning ABB banki “Davr bank”ning 51 foizi uchun 100 mln dollar to‘lagani ma’lum bo‘lgandi. ABB foyda shu ko‘rinishda qoladigan bo‘lsa, nazariy jihatdan pulini 4,4 yilda chiqarib olishi mumkin. 1-yanvar holati bo‘yicha, bank kapitali 1,9 trln so‘mni yoki 153 mln dollarni tashkil qildi. Bu “Davr bank” kapitalidan 28 foiz yuqori baholanganini bildiradi. Bu o‘z-o‘zidan bo‘lgani yo‘q.
+
+2025-yilda bank kapitali 52 foizga, aktivlari 31 foizga ko‘paydi.
+
+O‘zbekiston sharoitda bu kelishuvni ikkala tomon uchun ham foydali deyish mumkin.
+
+Ayniqsa, hukumat bir necha yildan beri davlat banklariga o‘z kapitali miqdorida bo‘lsa ham xaridor topishga qiynalayotgan bir paytda. Ozarbayjon bankining “Davr bank”ka transformatsiyasi silliq kechadigan bo‘lsa, bu bank tizimining jozibadorligini oshiradi.
+
+Angliya huquqiga asoslangan tizim nima beradi? Hukumat rejasiga ko‘ra, Toshkent xalqaro moliya markazida Angliya huquqiga asoslangan maxsus tartib joriy qilinadi. Bunda mustaqil moliyaviy regulyator hamda xorijiy sudyalar va ekspertlar faoliyat yuritadigan Toshkent xalqaro tijorat sudi ham tashkil etiladi. Bunday tartib xorijiy investorlarga uzoq muddatli barqarorlik va huquqiy himoya kafolatlarini beradi. Nizolarni hal etish va huquqlarni himoya qilish jarayonlariga mahalliy davlat organlari yoki boshqa tashkilotlarning aralashuvi cheklanishi investorlar ishonchini yanada mustahkamlaydi.
+
+Tayyor infratuzilma, zamonaviy texnologiyalar va yuqori ishlab chiqarish quvvatiga ega majmua sizning biznesingiz uchun yangi imkoniyatlarni ochib beradi. Mazkur obyektda bazalt tolali kompozit armatura ishlab chiqarish uskunalari hamda tayyor bino-inshootlar mavjud. Jizzax viloyati, Forish tumani, “Egizbuloq” mahalla fuqarolar yig‘ini, Hududi qishlog‘i, 3-uyda joylashgan ushbu ishlab chiqarish majmuasi – nafaqat ishlab chiqarish, balki samarali investitsiya uchun ham ajoyib imkoniyat! Umumiy yer maydoni – 20 gektar, qurilish osti maydoni – 4 126 m², barcha kommunal xizmatlar mavjud: elektr, suv, gaz. Yillik ishlab chiqarish quvvati: 2 670 tonna – 8 mmlik armatura, 2 003 tonna – bazalt tolasi. Uskunalar Germaniyada ishlab chiqarilgan. Ishlab chiqarish obyektining umumiy qiymati – 482 mlrd so‘m.
+
+Nega aynan Asakabankdan?
+
+To‘liq to‘lovda yirik chegirmalar taqdim etiladi. Bo‘lib to‘lash asosida xarid qilish imkoni mavjud: boshlang‘ich to‘lov – 5%, to‘lov muddati – 10 yilgacha, foiz stavkasi – Markaziy bankning asosiy stavkasi miqdorida (14%).
+
+Havola orqali rasmiy sahifamizga o‘ting va tasarrufimizdagi boshqa mulklarimiz bilan tanishing. Batafsil javob olish uchun (78)-147-64-02 raqamiga hoziroq qo‘ng‘iroq qiling yoki ushbu havola orqali ma’lumot olishingiz mumkin!
+
+Biznesingizni rivojlantirishning yangi bosqichi!
+
+24-iyun kuni amal qiladigan dollar kursi 25–26 so‘m atrofida oshishi kutilmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 11 980, O‘zmilliybank – 11 980, O‘zsanoatqurilishbank – 11 980, MKBank – 11 980. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Aloqabank – 11 990, Anorbank – 12 010, Apexbank – 12 020, Agrobank – 12 030. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+“Yangi bank”ning shahar markazidagi ofisi auksionga qo‘yildi. Markaziy bank yil boshida “Yangi bank” litsenziyasini qaytarib olgandi. Shundan so‘ng, tugatish komissiyasi orqali bankni tugatish ishlari olib borilmoqda. Komissiyaning 10-iyundagi qarori bilan “Yangi bank” bosh ofisi 163,3 mlrd so‘m boshlang‘ich narxda auksionga chiqarildi. Bino shahar markazida, “Milliy bank” bosh ofisi yonida joylashgan. Auksion 20-iyul kuni bo‘lib o‘tadi.
+
+“Trastbank” 32 yil siz bilan birga!
+
+1994-yildan beri zamonaviy va qulay bank xizmatlarini taqdim etib kelmoqdamiz.
+
+Har bir bosib o‘tilgan yil bu yuksalish, taraqqiyot hamda Siz, qadrli mijozlar, ishonchining ifodasidir. Innovatsion texnologiyalarni joriy qilish, mijozlar talablariga mos bank mahsulotlarini taklif etish va moliyaviy xizmatlar sifatini oshirish bizning ustuvor vazifamizdir.
+
+Istiqbolda yangi g‘oyalar-u loyihalar va yangi marralar kutmoqda.
+
+Albatta, Siz, mijozlar ishonchini oqlab, ushbu maqsadlarga birgalikda erishamiz! Bildirilgan ishonch uchun minnatdormiz!
+
+“Orient Finans bank” foydasini 1 trln so‘mdan oshirdi.
+
+2025-yilda “Orient Finans bank” yillik 1 trln so‘mdan ko‘proq foyda olgan banklar qatoriga kirdi. Bankning Moliyaviy hisobotning xalqaro standartlari hisobotiga ko‘ra, o‘tgan yili sof foyda 8,6 foizga o‘sdi va 1 trln so‘mdan oshdi. Bu borada bank mamlakatda kuchli beshlikni egallab turibdi. Yil davomida “Orient Finans bank” aktivlari 13,4 foizga o‘sdi va qariyb 19 trln so‘mga yetdi. Kredit portfeli esa 11,9 foizga ko‘payib, 14,2 trln so‘m bo‘ldi.
+
+Depozitlar 10,9 foizga oshdi va 12,4 trln so‘mni tashkil qildi.
+
+Bank aktivlarining katta qismi mijozlar mablag‘i hisobiga shakllanmoqda. Shunga qaramay, 2026-yil I chorakda bank foydasi 16,4 foizga pasayib, 265,7 mlrd so‘mga tushdi.
+
+22-iyun: banklararo to‘lovlarni qabul qilish 18:00 gacha uzaytirildi.
+
+Dollar yana 12 000 so‘mdan tushdi. 23-iyun uchun dollarning rasmiy kursi 11 990,26 so‘m (-68,19 so‘m) hisoblanadi.
+
+O‘zbekiston xalqaro moliya markazi yaratishda xalqaro tajribani o‘rganmoqda. O‘zbekistonda Toshkent xalqaro moliya markazini tashkil etish ustida ish olib borilayotgan bir paytda, Qozog‘istonning bu boradagi tajribasini o‘rganish biz uchun juda muhim. Ishonamanki, mazkur yo‘nalishda o‘zaro tajriba almashish nafaqat mamlakatlarimiz, balki butun Markaziy Osiyo mintaqasiga yanada ko‘proq investitsiya jalb qilishga yordam beradi, – deydi Saida Mirziyoyeva. Ma’lumot uchun, Astana xalqaro moliya markazi 2018-yilda ishga tushirilgan bo‘lib, bu davrda markaz orqali 21 mlrd dollardan oshiq investitsiya jalb qilingan.
+
+O‘zbekistonliklar ko‘proq uy “remonti” uchun kredit olmoqchi. Markaziy bank I chorak uchun “Iste’mol kayfiyati” sharhini taqdim qildi. Unda 4 100 ga yaqin respondent qatnashgan so‘rovnoma natijasida mamlakatda kreditga bo‘lgan ehtiyoj tahlil qilingan. So‘rovnoma natijalari bo‘yicha, aholining yarmidan ko‘pida kreditga bo‘lgan ehtiyoji ortgan – 56 foiz. Bunda kam daromadli qatlamda kreditga talab oshib borayotgan bo‘lsa, 20 mln so‘mdan ko‘proq daromad qiluvchilarda kamayishda davom etmoqda.
+
+Kreditga bo‘lgan talab asosan uy-joy ta’miri sabab shakllanmoqda.
+
+Ta’lim, to‘y va avtomobil uchun xarajatlar keyingi o‘rinda. Shu o‘rinda uy “remonti” uchun boshlang‘ich to‘lovsiz kredit berayotgan banklar ro‘yxatini bu yerdan topish mumkin.
+
+InfinBANK islomiy moliyalashtirish yo‘nalishida 60 million dollardan ortiq qiymatdagi strategik bitim imzoladi. Ozarbayjon poytaxti Boku shahrida o‘tayotgan Islom taraqqiyot banki guruhining yillik anjumani “The 2026 IsDB Annual Meetings” doirasida InfinBANK va Xalqaro islom savdo-moliya korporatsiyasi o‘rtasida muhim kelishuvga erishildi. Umumiy qiymati 60 million AQSh dollaridan ortiq bo‘lgan bu bitim islomiy moliyalashtirish tamoyillari asosida tuzilgan bo‘lib, bank mijozlarining tashqi savdo, eksport va import operatsiyalarini qo‘llab-quvvatlash imkoniyatlarini kengaytirishga qaratilgan. Bundan tashqari, anjuman doirasida Xususiy sektorni rivojlantirish bo‘yicha Islomiy korporatsiya va Islomiy investitsiyalar va eksport kreditlarini sug‘urtalash korporatsiyasi bilan yangi moliyaviy mahsulotlarni joriy etish hamda investitsiyalarni sug‘urtalash bo‘yicha muzokaralar olib borildi. Ushbu kelishuvlar mamlakatimizda tadbirkorlar uchun islomiy moliyaviy yechimlarni yanada qulay, tushunarli va ommabop qilish borasidagi tizimli ishlarning navbatdagi amaliy bosqichi hisoblanadi.
+
+Markaziy bank I chorak yakunlariga ko‘ra, murojaatlar bo‘yicha eng salbiy ko‘rsatkichga ega Top 10 banklar ro‘yxatini e’lon qildi. Indeks ko‘rsatkichida “Biznesni rivojlantirish banki”, “Anorbank” va “MKBank” eng yuqori ko‘rsatkichni qayd etdi. Muhim: Indeks banklarning moliyaviy holati va barqarorligini baholamaydi.
+
+23-iyun kuni amal qiladigan dollar kursi 53–54 so‘m atrofida pasayishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Aloqabank – 12 070, O‘zmilliybank – 12 050, Asakabank – 12 040, Infinbank – 12 040. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Apex bank – 12 070, Octobank – 12 070, Asakabank – 12 080, Anorbank – 12 075. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+19-iyun: banklararo to‘lovlarni qabul qilish 18:00 gacha uzaytirildi.
+
+22-iyun uchun dollarning rasmiy kursi 12 058,45 so‘m (-27,11 so‘m) hisoblanadi.
+
+Uzcard Toshkent xalqaro investitsiya forumi 2026 da: sun’iy intellekt moliya sektori kelajagini qanday o‘zgartirmoqda. V Toshkent xalqaro investitsiya forumi doirasida UCMG bosh direktori David Melikidze “Sun’iy intellekt, raqamli boshqaruv va innovatsiyalar: investitsiyalarning navbatdagi chegarasi” mavzusidagi panel muhokamasida ishtirok etdi. Taqdimot davomida moliya sohasi uchun istiqbolli sun’iy intellekt-yechimlar namoyish etildi: xulq-atvor skoringi (Propensity Score), firibgarlikka qarshi kurash tizimlari (Fraud Management) hamda mijozlar uchun shaxsiylashtirilgan takliflarni shakllantiruvchi Next Best Offer texnologiyasi. Uzcard O‘zbekistonning raqamli iqtisodiyoti va innovatsion moliyaviy infratuzilmasini rivojlantirishda ishtirok etishda davom etmoqda. 2026-yilgi Jahon chempionati esdalik tangalarini qayerdan olsa bo‘ladi?
+
+Markaziy bank cheklangan miqdorda O‘zbekiston milliy jamoasining futbol bo‘yicha Jahon chempionatidagi ilk ishtiroki uchun tangalar chiqargandi. Bunda 31,1 gramm og‘irlikdagi 500 dona oltin, 3 000 dona kumush tangalar banklarda sotilmoqda. Toshkent shahri bo‘yicha hozirda rasmdagi banklarda oltin quymalarini topish mumkin. Esdalik tangalar narxi 19-iyun holatiga ko‘ra quyidagicha (qavs ichida qaytarib sotib olish narxi): oltin tanga – 53,6 mln so‘m (50 mln so‘m), kumush tanga – 1,6 mln so‘m (800 ming so‘m). Biroq, Jahon chempionati-2026 tangalari cheklangan miqdorda chiqarilgani uchun, narxlar har bir bankda farq qilishi mumkin.
+
+Bosh to‘lovni 3 oyga bo‘lib to‘lang! Iskander buildings Mezbon loyihasidan ikki qavatli dupleks xonadon xarid qiling va bosh to‘lovini 3 oyga bo‘lib to‘lang! Bunda bosh to‘lovlar 72 mlndan boshlanadi, 36 oy to‘lov muddati asosida. Loyiha hududida: bolalar maydoni, sport maydoni, ikki qavatli parkovka, eko zona kabi barcha qulayliklar mavjud. Yaqinida esa 108 gektarlik bog‘ bo‘ladi! “Orient Finans bank” aksiyadorlari o‘zgargan.
+
+So‘nggi rasmiy ma’lumotlarga ko‘ra, Apex Bank aksiyadori Dilmurod Po‘latov Orient Finans Bank’dagi ulushini sotgan.
+
+Hozirda “Orient Finans bank”ning asosiy aksiyadori 57 foizdan oshiq ulush bilan Saken Po‘latov hisoblanadi.
+
+Sitora Axmedjonovaning ulushi esa 28 foizgacha ko‘paygan. Saken Po‘latov Rauf Kamildjanov bilan birgalikda 50 foizdan ulush bilan Orient Group Management’ga egalik qiladi. Bu kompaniya tarkibiga Makro va Golden House kabi mamlakatdagi yirik bizneslar kiradi. Rauf Kamildjanov 2021-yildan 2024-yilgacha “Garantbank”ning asosiy aksiyadori bo‘lgan. Hozirda u “Amirsoy”ning uchdan biriga ham ega. Sal keyinroq “Orient Finans bank”ning 2025-yilgi moliyaviy hisobotini tahlil qilamiz.
+
+Jahon chempionatiga yoki boshqa sayohatga yo‘l olishni rejalashtirayapsizmi? Agar shunday bo‘lsa, tayyorgarlikni hozirdan boshlagan ma’qul. Sayohatda eng muhimi – to‘lovlar haqida xavotir olmaslik. InfinBANK ilovasi orqali InfinBaraka kartasi bir necha daqiqada rasmiylashtiring va dunyoning istalgan nuqtasida chipta, mehmonxona, xaridlar yoki restoranlardagi to‘lovlarni muddatli to‘lov bilan amalga oshiring. InfinBaraka muddatli to‘lov kartasi bilan 100 mln so‘mgacha limitdan foydalanib, xaridlarni 24 oygacha bo‘lib to‘lashingiz mumkin. InfinBANK mobil ilovasini yuklab oling va kartani onlayn buyurtma qiling. Karta alkogol va tamaki mahsulotlari xaridiga tatbiq etilmaydi.
+
+22-iyun kuni amal qiladigan dollar kursi 20–21 so‘m atrofida pasayishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Aloqabank – 12 080, Orient Finans bank – 12 080, Asakabank – 12 080, Infinbank – 12 080. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Xalq banki – 12 100, Asia Alliance Bank – 12 125, Octobank – 12 130, Agrobank – 12 130. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Apex Bank 2025-yilni 20,6 mlrd so‘m foyda bilan yakunladi. 2025-yil yakunlariga ko‘ra, Apex Bank’ning xalqaro moliyaviy hisobot standartlari asosida tayyorlangan moliyaviy hisoboti e’lon qilindi. Bank yil davomida 20,6 mlrd so‘m sof foyda oldi. Hisobotga ko‘ra, 2024-yilda bank 67,8 mlrd so‘m zarar ko‘rgan edi. iHamkor.uz ma’lumotlariga ko‘ra, Apex Bank’ning 50 foizdan ulushi Dilmurod Po‘latov va Xamidulla Muxitdinovga tegishli. Ular Apex Moliya mikromoliya tashkilotida ham 50 foizdan ulushga ega. Dilmurod Po‘latov Orient Finans Bank’ning yirik aksiyadorlaridan biri hisoblanadi. Xamidulla Muxitdinov esa Apex Insurance sug‘urta kompaniyasida ulushga ega. Moliyaviy hisobotning xalqaro standartlari hisobotiga ko‘ra, Apex Insurance’ning sof foydasi 2025-yilda 8,2 foizga qisqarib, 295,9 mlrd so‘mni tashkil etgan.
+
+Bosh to‘lovni 3 ga bo‘lib to‘lang! Xon Saroy kompaniyasining Toshkent shahri Yashnobod tumanida joylashgan “Muhabbat Shahri” loyihasidan 2 xonali xonadon tanlang va bosh to‘lovni 3 bosqichda amalga oshiring. To‘lov shartlari bo‘yicha batafsil ma’lumot olish: 715040400.
+
+Agrobank Jahon chempionati kayfiyatini muxlislarga yanada yaqinlashtirmoqda. Jahon chempionati translyatsiyasining bosh homiysi sifatida Agrobank ko‘chalarda maxsus aksiya o‘tkazib, futbol muxlislariga chempionat ruhidagi sovg‘alarni taqdim etdi. Katta futbol bayrami oldidan kayfiyat ham shunga yarasha.
+
+19-iyun uchun dollarning rasmiy kursi 12 085,56 so‘m (+33,51 so‘m) hisoblanadi.
+
+Chery Tiggo 8 Hybrid – shahar, tog‘li yo‘nalishlar va uzoq safarlar uchun yaratilgan premium toifasidagi 7 o‘rindiqli krossover. 1200+ km gacha yurish zaxirasi, tejamkor gibrid texnologiyasi va keng oilaviy salon har bir safarni qulay va ishonchli qiladi. Gibrid texnologiyasi, 7 o‘rindiqli keng salon, tog‘li yo‘nalishlarda qulay harakatlanish, zamonaviy va tejamkor yechim, 7 yil yoki 200 000 km kafolat. Qulay shartlar: boshlang‘ich to‘lov – 30% dan, yillik stavka – 0%, to‘lov muddati – 60 oygacha. Sug‘urta tanlangan to‘lov muddati asosida alohida hisoblanadi. Batafsil ma’lumot uchun qo‘ng‘iroq qiling: +998-55-500-90-55.
+
+Markaziy bank esdalik tangalari tirajini oshirdi. Katta qiziqish va kelib tushgan ko‘plab murojaatlar sababli Markaziy bank esdalik tangalari qo‘shimcha ravishda zarb etilishini ma’lum qildi. Dastlab 100 dona oltin va 1000 dona kumush tanga chiqarilishi rejalashtirilgan bo‘lsa, endilikda yana 400 dona oltin va 2000 dona kumush tanga ishlab chiqariladi. Jahon chempionati uchun esdalik tangalari 999,9 probadagi sof oltindan tayyorlanib, og‘irligi 31,1 gramm bo‘ladi. Sotuvlar bugun, 18-iyundan boshlanadi.
+
+Butun mamlakatni birlashtiradigan lahzalarda o‘z uslubingizda namoyish eting. Honor 600 Pro bilan cheksiz ijodkorlikni kashf eting va futbolga bo‘lgan ishtiyoqingizni o‘zgacha kontent orqali ifodalang. Ijodkorlikning yangi davri!
+
+19-iyun kuni amal qiladigan dollar kursi 33–34 so‘m atrofida oshishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Anorbank – 12 050, Infinbank – 12 050, Asakabank – 12 050, Turonbank – 12 050. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Asia Alliance Bank – 12 095, Hayotbank – 12 100, Asakabank – 12 100, Davrbank – 12 100. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Agrobank va Maktabgacha va maktab ta’limi vazirligi tashabbusi bilan O‘zbekistonning barcha hududlarida terma jamoamiz o‘yinlari uchun jonli translyatsiya maydonchalari tashkil etilmoqda. Minglab o‘quvchilar, o‘qituvchilar va futbol muxlislari 2026-yilgi Jahon chempionatidagi tarixiy o‘yinlarni birgalikda kuzatish imkoniyatiga ega bo‘ladi. Agrobank – 2026-yilgi Jahon chempionati translyatsiyalarining bosh homiysi.
+
+Davlat banklari xodimlari ertaga soat 10:00 dan ishga chiqishi mumkin. Prezident Shavkat Mirziyoyev 18-iyun kuni barcha davlat tashkilotlarida ish vaqtini soat 10:00 da boshlanishini belgilab berdilar – Prezident matbuot kotibi Sherzod Asadov. Natijada 9 ta davlat banki xodimlari uchun ham ish vaqti bir soat kechroq boshlanishi mumkin. Ma’lumot uchun, O‘zbekiston futbol terma jamoasi ertaga, 18-iyun kuni Toshkent vaqti bilan soat 7:00 da Jahon chempionatidagi birinchi o‘yinini o‘tkazadi.
+
+Asosiy stavka o‘zgarmadi. Markaziy bank asosiy stavkani yillik 14 foiz darajasida o‘zgarishsiz qoldirish to‘g‘risida qaror qabul qildi.
+
+“Futbol deb nafas olmasang, bu yo‘l seniki emas” – Otabek Shukurov. Agrobankning “Qahramonlar” loyihasida O‘zbekiston milliy terma jamoasi futbolchisi Otabek Shukurovning katta futbol sari mashaqqatli yo‘li haqida hikoya qilinadi. Filmda uning bolalikdagi orzulari, akademiyadagi mashaqqatli mashg‘ulotlari, legionerlikdagi bosim, moddiy qiyinchiliklari va professional futbolga olib kelgan hayotiy sinovlari yoritiladi. Bir vaqtlar yirtilgan butsalarini ta’mirlab yurgan futbolchi bugun O‘zbekiston milliy terma jamoasi safida to‘p surmoqda.
+
+18-iyun uchun dollarning rasmiy kursi 12 052,05 so‘m (+39,93 so‘m) hisoblanadi.
+
+O‘zbekistonliklar qaysi banklarda ko‘proq pul saqlaydi? 1-may holatiga ko‘ra, O‘zbekiston banklarida jismoniy shaxslar uchun depozit portfeli 170 trln so‘mdan oshiqni tashkil qilmoqda. Aholi pullarining yarmi 5 ta bank hissasiga to‘g‘ri keladi – “Kapitalbank” (15,8 foiz), “Agrobank” (11,2 foiz), “Milliy bank” (10,7 foiz), “O‘zsanoatqurilishbank” (6,8 foiz) va “Asakabank” (5,7 foiz). “Kapitalbank” yetakchilikni saqlab turgan bo‘lsa-da, “Agrobank” va “Milliy bank” u qadar uzoqda emas. Jismoniy shaxslar uchun depozitlar aholi bankka qo‘ygan omonatlar va ularning kartasidagi pullardan iborat.
+
+To‘plamga quyidagilar kiradi: sovutgich, gaz plitasi, sochiq solingan sovutgich, kir yuvish mashinasi, televizor. Va har bir mijoz uchun yoqimli bonus! O‘zingiznikini maxsus narxda oling! Hoziroq +998909827565 yoki +998935472774 raqamlariga qo‘ng‘iroq qilib buyurtma bering va uyingizni yanada qulayroq qiling! Yoki bizga Telegram orqali yozing: Bizning manzilimiz: Toshkent, Uchtepa tumani, mo‘ljal – Uchtepa hokimiyati. Yandex Maps’da: Arzon Texnika. Toshkentdagi maishiy texnika uchun eng yaxshi narxlar!
+
+18-iyun kuni amal qiladigan dollar kursi 37–38 so‘m atrofida oshishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Aloqabank – 12 010, Infinbank – 12 010, Asakabank – 12 010, Turonbank – 12 010. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Hayotbank – 12 050, Asakabank – 12 060, Davrbank – 12 060, Asia Alliance Bank – 12 060. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Amerika biznesining O‘zbekistonga bo‘lgan qiziqishi ortmoqda – Saida Mirziyoyeva. 16-iyun kuni, V Toshkent xalqaro investitsiya forumi arafasida O‘zbekiston Respublikasi Prezidenti, AQSh Xalqaro moliyaviy taraqqiyot korporatsiyasi hamda Eksport-import banki rahbariyati, shuningdek, Amerika biznes doiralari vakillari ishtirokida davra suhbati bo‘lib o‘tdi. Uchrashuv haqida Saida Mirziyoyeva o‘z sahifasida ma’lum qildi. Uning ta’kidlashicha, Amerika moliyaviy institutlari va kompaniyalarining O‘zbekistonga bo‘lgan qiziqishi ortib bormoqda. Markaziy bank 2026-yilgi Jahon chempionati yo‘llanmasiga bag‘ishlangan esdalik tangalarni sotuvga chiqaradi.
+
+O‘zbekiston milliy terma jamoasining tarixda ilk bor Jahon chempionati final bosqichiga yo‘llanma olishi munosabati bilan Markaziy bank maxsus cheklangan esdalik tangalarni muomalaga chiqaradi. Tangalarda terma jamoaning 26 nafar futbolchisi silueti yagona “Oq bo‘ri” obraziga uyg‘unlashtirilgan bo‘lib, kompozitsiya tarixiy natijaning jamoaviy mehnat va birdamlik mahsuli ekanini ifodalaydi. Cheklangan tiraj: 100 dona oltin tanga, 1 000 dona kumush tanga. Esdalik tangalari savdosi 18-iyundan boshlanadi. Narxlar hamda sotuv amalga oshiriladigan filiallar ro‘yxati Markaziy bankning rasmiy veb-saytida e’lon qilinadi.
+
+Uydan chiqmay ham biznes qilish mumkin. G‘ijduvonlik Laylo Obidova uy sharoitida stol-stul to‘qishni yo‘lga qo‘yib, mahalladagi 10 ga yaqin xotin-qizni ham ish bilan ta’minlagan.
+
+Ziraat Bank O‘zbekistondagi faoliyatini kengaytirmoqchi. Bugundan beshinchi Toshkent xalqaro investitsiya forumi boshlandi. Unda Ziraat Bank Uzbekistan raisi Volkan Gyuldyurmez bankning O‘zbekistondagi faoliyatini kengaytirish reja qilinganini aytdi. Ziraat Bank Turkiyadagi eng yirik davlat banki bo‘lib, hozirda O‘zbekistonda 7 filialga ega. Bank rahbari yil yakuniga qadar Xorazm, Namangan va boshqa hududlarda yangi filiallar ochilishi va bankning mamlakatga sarmoyasi ko‘payishini ma’lum qildi.
+
+17-iyun uchun dollarning rasmiy kursi 12 012,12 so‘m (+32,29 so‘m) hisoblanadi.
+
+ABB “Davr bank”dagi ulushini 74 foizgacha oshirishi mumkin. “Davr bank”ning 51 foizi Ozarbayjon xalqaro banki tomonidan 100 mln dollardan ko‘proqqa sotib olinmoqda. Ikkala bank o‘rtasida kelishuv rasman tasdiqlandi. “Davr bank” hisobotida aytilishicha, Ozarbayjon banki ulushi kelgusida 23 foizga oshib, 74 foizga yetishi ehtimoli bor. Hozirda “Davr bank”ning asosiy aksiyadori 42 foiz bilan Lutfulla Ubayev hisoblanadi. 2026-yilning ikkinchi yarmidan bank “ABB Davr bank” nomi ostida faoliyat yuritishi mumkin.
+
+100 mln so‘mgacha mikroqarz. Rejalar boru, mablag‘ yetishmayaptimi? Agrobankda mikroqarz uchun arizani telefonning o‘zida topshirish mumkin. 100 mln so‘mgacha, 5 yilgacha, yillik 25% dan 34% gacha. Agrobank Mobile’da “Kreditlar” bo‘limiga kirib, ariza qoldirasiz. Ariza ma’qullansa, pul kartangizga tushadi.
+
+17-iyun kuni amal qiladigan dollar kursi 30–31 so‘m atrofida oshishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 11 980, Anorbank – 11 975, Turonbank – 11 975, Aloqabank – 11 970. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Asakabank – 12 010, Davrbank – 12 020, Hayotbank – 12 020, Tenge bank – 12 030. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Bungacha Boshqaruv raisi vazifasini bajaruvchi sifatida ish boshlagan polshalik bankir endilikda doimiy faoliyat olib boradi.
+
+16-iyun uchun dollarning rasmiy kursi 11 979,83 so‘m (-1,98 so‘m) hisoblanadi.
+
+Qaysi banklar uyni remont qilish uchun kredit bermoqda?
+
+Agrobank: miqdori – 170 mln so‘mgacha, foiz stavkasi – 24,99%, muddati – 10 yilgacha, qisqa raqam: 1216. Asakabank: miqdori – 170 mln so‘mgacha, foiz stavkasi – 21,99%, muddati – 10 yilgacha, qisqa raqam: 1152. Xalq banki: miqdori – 300 mln so‘mgacha, foiz stavkasi – 24%, muddati – 10 yilgacha, qisqa raqam: 1106. Turonbank: miqdori – 170 mln so‘mgacha, foiz stavkasi – 25%, muddati – 10 yilgacha, qisqa raqam: 1220. Miqdori – 412 mln so‘mgacha, foiz stavkasi – 26%, muddati – 10 yilgacha, qisqa raqam: 1220. Hamkorbank: miqdori – 600 mln so‘mgacha, foiz stavkasi – 26% dan, muddati – 6 yilgacha, qisqa raqam: 1256. Infinbank: miqdori – 206 mln so‘mgacha, foiz stavkasi – 29,99%, muddati – 6 yilgacha, qisqa raqam: 1214. Miqdori – 200 mln so‘mgacha, foiz stavkasi – 32%, muddati – 10 yilgacha, qisqa raqam: 1180.
+
+Batafsil orqali linkka bosib, banklarning rasmiy saytidan kredit haqida to‘liq ma’lumot olish mumkin. Banklar ta’mir uchun boshqa turdagi kreditlar ham ajratmoqda.
+
+Komissiyasiz to‘lovlar – bitta kartada. Agrobank’ning Uzcard-UnionPay kobeyj kartasini Alipay va WeChat Pay’ga bog‘lab, komissiyasiz to‘lov qilish mumkin. Karta 180 dan ortiq mamlakat va hududda ishlaydi. Shuningdek, NFC orqali to‘lov va UnionPay infratuzilmasidan foydalanish imkoni bor. Kartani Agrobank filiallarida rasmiylashtirish mumkin.
+
+Ilon Mask tarixdagi birinchi trillionerga aylandi. SpaceX IPOsi muvaffaqiyatli o‘tkazilgach, Ilon Maskning boyligi 1,1 trln dollardan oshdi. Birlamchi ommaviy joylashtiruv orqali SpaceX 75 mlrd dollar jalb qildi va kompaniyaning bozor qiymati 1,77 trln dollarga baholandi. Shundan so‘ng Maskning SpaceX’dagi ulushi 866 mlrd dollarga yetdi. Milliarderning qolgan boyligi Tesla, X va boshqa kompaniyalarga to‘g‘ri keladi. Mask 400 mlrd dollarlik marraga bundan 1,5 yil avval yetib borgandi. Uning boyligi shu darajada katta tezlikda o‘smoqdaki, keyingi 4 nafar milliarder boyligi yig‘indisidan ham ko‘proq.
+
+Chery Tiggo 8 Hybrid – shahar, tog‘li yo‘nalishlar va uzoq safarlar uchun yaratilgan premium toifasidagi 7 o‘rindiqli krossover. 1200+ km gacha yurish zaxirasi, tejamkor gibrid texnologiyasi va keng oilaviy salon har bir safarni qulay va ishonchli qiladi. Gibrid texnologiyasi, 7 o‘rindiqli keng salon, tog‘li yo‘nalishlarda qulay harakatlanish, zamonaviy va tejamkor yechim, 7 yil yoki 200 000 km kafolat. Qulay shartlar: boshlang‘ich to‘lov – 30% dan, yillik stavka – 0%, to‘lov muddati – 60 oygacha. Sug‘urta tanlangan to‘lov muddati asosida alohida hisoblanadi. Batafsil ma’lumot uchun qo‘ng‘iroq qiling: +998-55-500-90-55.
+
+“Barcha xavflar inobatga olingan” Markaziy bank 2027-yil oxirida 5 foizlik inflyatsiyaga erishishiga ishonmoqda. Bu haqda bugungi Senat yig‘ilishida Timur Ishmetov aytib o‘tdi. Regulyatorning 2025-yilgi faoliyati to‘g‘risidagi hisobotda inflyatsiyani 5 foizga tushirish bo‘yicha jiddiy xavflar ko‘rilmayotgani ta’kidlandi. Biroq, xavflar kutilganidan sezilarli darajada farq qilsa, bu, albatta, natijaga ta’sir qilishi mumkin.
+
+Prezident qarori bilan qurilayotgan 108 gektarlik bog‘ Mezbon loyihasining yaqinida bo‘ladi! Mezbon bilan tabiatga yanada yaqin bo‘ling! Hozirda xonadonlarni 6.2 mln oylik to‘lov, 36 oy muddatli to‘lov asosida xarid qilishingiz mumkin. Loyiha hududida: eko hudud, bolalar maydonchalari, sport maydonlari, ikki qavatli yer osti parkovkasi kabi barcha qulayliklar mavjud.
+
+Yosh oilalarga ijara pulining bir qismini qaytarib berish xizmati ishga tushdi. My.gov.uz’da ijtimoiy himoyaga muhtoj yosh oilalar uchun yangi xizmat paydo bo‘ldi. Endilikda “Ijtimoiy reyestr”ga kiritilgan yosh oilalar turar joy ijarasi xarajatlarini qoplash uchun onlayn ariza yuborishlari mumkin: Kompensatsiya miqdori qancha? Mablag‘ 12 oygacha bo‘lgan muddatga, har oy ijara to‘lovining 50 foizigacha miqdorda ajratiladi. Bunda Toshkent shahri, Nukus shahri va viloyat markazlarida – bazaviy hisoblash miqdorining 3 baravarigacha (1 mln 236 ming so‘m), boshqa hududlarda – bazaviy hisoblash miqdorining 2 baravaridan (824 ming so‘m) oshmagan miqdorda.
+
+Nega tadbirkorlar sportga millionlab dollar tikyapti? Oddiygina bitta futbol o‘yini minglab reklama roliklaridan kuchliroq effekt berishi, bitta shaxmat partiyasi esa mamlakat haqida millionlab odamlarga hikoya qilib berishi mumkin. Bugun sport medal uchun kurashdan ko‘ra kattaroq narsaga aylangan. Bu – imij, ta’sir va dunyo e’tibori uchun kurash.
+
+Malik Avazov “MKBank” Boshqaruv raisi bo‘lishi kutilmoqda. U joriy yil mart oyidan beri “Anorbank” Boshqaruv raisi o‘rinbosari sifatida ishlab kelayotgandi. Avazov bungacha 2019-yildan 2026-yilgacha “Ipak yo‘li” bankida ham shu lavozimda ishlagandi. Avvalroq “MKBank” Boshqaruv raisi Orif Bo‘tayev Qishloq xo‘jaligi vaziriga o‘rinbosar etib tayinlangandi.
+
+12-iyun: banklararo to‘lovlarni qabul qilish 18:00 gacha uzaytirildi.
+
+15-iyun uchun dollarning rasmiy kursi 11 981,81 so‘m (-32,67 so‘m) hisoblanadi.
+
+Toshkent traktor zavodi yangi ko‘rinishda ishlamoqda. Mashhur “Toshkent traktor zavodi” hozirda yangi nom bilan faoliyat olib bormoqda – Agrotech Klaster. Zavod Chirchiqqa ko‘chirilgan bo‘lib, uning tarkibiga “Toshkent qishloq xo‘jaligi mashinasozligi zavodi”, “Agregat zavodi”, “Texnolog”, “Texnolog-stan” va “Agrosanoatmashinvest” kiritilgan. Hozirda zavod hududida o‘nlab turdagi zamonaviy texnika ishlab chiqarilmoqda. Ular orasida kombayndan tortib traktorgacha bor. Bu agrotexnika vositalari uchun subsidiya va imtiyozli kredit ham taqdim qilinadi. “Agrobank”ning Agrozamin.uz platformasi orqali texnikalarni imtiyozli shartlarda xarid qilish mumkin.
+
+Batafsil ma’lumotni bu yerdan olish mumkin.
+
+Eskrou bitimlari mayda ham kamaygan. May oyida ko‘chmas mulk va transport oldi-sotdi bitimlari bo‘yicha 29 mingtadan biroz ko‘p shartnoma rasmiylashtirildi. Eskrou tizimi boshlangan aprel oyida shartnomalar soni 31,7 mingtadan oshiq edi. Aprel oyidayoq yangi tizim ortidan ko‘chmas mulk savdosi 3,2 barobarga, avtomobil savdosi 4,7 barobarga tushib ketgandi. Naqdsiz to‘lovlarga o‘tish uy-joy va avtomobil bozorini sovutishda davom etmoqda.
+
+15-iyun kuni amal qiladigan dollar kursi 34–35 so‘m atrofida pasayishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: O‘zmilliybank – 12 000, MKBank – 11 990, Kapitalbank – 11 990, Infinbank – 11 990. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Anorbank – 12 030, Asakabank – 12 040, Asia Alliance Bank – 12 055, O‘zmilliybank – 12 060. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Milliy jamoamiz maydonga tushganda, butun yurt bir yurak bo‘lib qo‘llab-quvvatlaydi! Agrobank esa nafaqat bank xizmatlari, balki futbolimiz va milliy jamoamizga bo‘lgan e’tibori bilan ham xalqimizga yaqin. Translyatsiyaning bosh homiysi sifatida Agrobank muxlislar uchun o‘yinlarni qulay, sifatli va zavqli tomosha qilish imkonini yaratishga hissa qo‘shmoqda. Birga muxlislik qilamiz!
+
+Click 375,8 mlrd so‘m sof foyda oldi. 2025-yilda Click to‘lov tashkiloti sof foydasini 27,3 foizga yoki 80 mlrd so‘mga oshirib, 375,8 mlrd so‘mga yetkazdi. Kompaniya daromadi esa 36 foizga o‘sdi va 702,6 mlrd so‘mga yetdi. 2024-yilda 516,4 mlrd so‘m daromad ko‘rilgandi. Ma’lumot uchun 2026-yil I chorakda Click sof foydasi 7,4 foizga o‘sib, 78,6 mlrd so‘mni tashkil qilgandi.
+
+12-iyun uchun dollarning rasmiy kursi 12 014,48 so‘m (-39,55 so‘m) hisoblanadi.
+
+O‘zbekiston terma jamoasiga birgalikda muxlislik qilamiz. Bu sport hodisasi o‘zbek futboli tarixida alohida o‘rin egallaydi. Ilk bor O‘zbekiston milliy terma jamoasi jahon chempionatiga yo‘l olib, xalqaro maydonda butun mamlakatimiz, xalqimizning matonati, irodasi va g‘alabaga bo‘lgan intilishini namoyon etadi. Barchamiz – stadionlarda, ekran qarshisida, oila davrasida va do‘stlar bilan birga o‘z jamoamiz atrofida birlashamiz. Biz ushbu hayajonli lahzalarni birgalikda his qilamiz, har bir o‘yin uchun jon kuydiramiz va O‘zbekistonning barcha muxlislari kabi terma jamoamizga ishonamiz. Jamoamizni so‘nggi hushtak chalingunicha qo‘llab-quvvatlaymiz, yutuqlaridan quvonamiz va unga bo‘lgan ishonchimizni bir lahzaga bo‘lsa-da so‘ndirmaymiz. Zero, bu shunchaki futbol emas. Bu – barchamizni birlashtirgan milliy iftixor onidir.
+
+O‘zbekiston Milliy banki – doimo siz bilan birga.
+
+“Ko‘chada qolishga tayyor bo‘lsangiz, kredit oling” Sirdaryo viloyati hokimi Erkinjon Turdimov qabuliga kelgan onaxonni 120 mln so‘mlik imtiyozli kredit olishdan qaytardi. “Bir yildan keyin kreditni foizini, asosiy qismini qaytara olmay qolsangiz, uyingizni sotib yuborib, kreditni qaytarishga rozimisiz?” Ma’lumot uchun, Turdimov faoliyati davomida “O‘zsanoatqurilishbank” va “Milliy bank”da turli xil lavozimlarda ishlagan.
+
+Chery Tiggo 8 Hybrid – tog‘lar, shahar va uzoq yo‘llar uchun yaratilgan 7 o‘rinli premium krossover. 1200+ km gacha yurish masofasi, tejamkor gibrid texnologiyasi va keng oilaviy salon – har bir safaringizni yanada qulay va ishonchli qiladi. Gibrid texnologiya, 7 o‘rindiqli keng salon, tog‘li yo‘llar uchun qulay harakat, zamonaviy va tejamkor yechim, 7 yil yoki 200 000 km kafolat. Boshlang‘ich to‘lov: 128 970 000 so‘mdan. Sug‘urta alohida hisoblanadi va tanlangan to‘lov muddatiga bog‘liq. Batafsil ma’lumot uchun qo‘ng‘iroq qiling: +998-55-500-90-55.
+
+Ipoteka kreditini banklar nechi foizdan bermoqda? Bu hafta banklarda ipoteka krediti bo‘yicha o‘rtacha foiz stavkasi 22,2 foizni tashkil qildi.
+
+Markaziy bank bu bo‘yicha ma’lumotlarni aprel oyidan beri e’lon qilib kelmoqda.
+
+O‘shanda o‘rtacha ipoteka 23,5 foizdan berilayotgandi. Hozirda eng arzon ipoteka 18 foiz bilan “Orient Finans bank”da bo‘lib turibdi. Eng qimmati esa “Universalbank”, Asia Alliance Bank va “Turon bank” tomonidan berilmoqda – 26 foiz. Faoliyat yuritayotgan 34 ta bankdan 19 tasi ipoteka krediti ajratmoqda.
+
+To‘liq ma’lumot uchun banklarning rasmiy saytiga o‘tish tavsiya qilinadi.
+
+12-iyun kuni amal qiladigan dollar kursi 33–34 so‘m atrofida pasayishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 12 050, Anorbank – 12 045, Asakabank – 12 040, O‘zmilliybank – 12 040. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Hayotbank – 12 080, Xalq banki – 12 080, Davrbank – 12 080, Octobank – 12 090. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Rasmiy daromadingiz bo‘lmasa ham Chevrolet olish mumkin – Asakabank 5 yilgacha 0%li avtokredit beryapti! Avtomobil olishni keyinga qoldirib yurganlar uchun yaxshi imkoniyat chiqibdi. Asakabank Damas, Labo, Captiva, Tahoe, Onix va Tracker avtomobillari uchun 0% foizli avtokredit taklif qilmoqda. Eng muhimi, ushbu kreditdan nafaqat rasmiy daromadga ega fuqarolar, balki belgilangan shartlar asosida rasmiy daromadi bo‘lmagan mijozlar ham foydalanishi mumkin. Onix va Tracker uchun muddat 60 oygacha, ya’ni 5 yilgacha. Damas, Captiva va Tahoe uchun muddat 36 oygacha. Labo uchun muddat 24 oygacha. Va eng qizig‘i – kredit foizi 0%!
+
+Boshlang‘ich badal esa tanlangan muddatga qarab 25%dan boshlanadi. Yana bir yaxshi tomoni, agar eski avtomobilingiz bo‘lsa, uni Trade-In orqali topshirib, qiymatini boshlang‘ich badal sifatida hisoblatishingiz mumkin. To‘g‘risi, hozirgi sharoitda 0% foiz, 5 yilgacha muddat va rasmiy daromadsiz mijozlar uchun ham imkoniyat borligi kam uchraydigan takliflardan biri.
+
+Batafsil ma’lumot olish va ariza qoldirish uchun Asakabank.uz saytiga kiring yoki 1152 qisqa raqamiga qo‘ng‘iroq qiling.
+
+Yakka tartibdagi tadbirkor va o‘zini o‘zi band qilganlar qancha soliq to‘laydi? 1-iyundan boshlab O‘zbekistonda biznes vakillari uchun qo‘shilgan qiymat solig‘i chegarasi bazaviy hisoblash miqdorining 12 ming baravarigacha ko‘tarildi. Ya’ni, biznes vakillari endilikda tushumi 1 mlrd so‘mdan oshganda emas, 4,94 mlrd so‘mdan oshganda 12 foizlik qo‘shilgan qiymat solig‘i va foyda solig‘iga o‘tadi. Bunda o‘zini o‘zi band qilganlar va yakka tartibdagi tadbirkorlar uchun aylanmadan olinadigan 1 foizlik soliq chegarasi ham 1 mlrd so‘mdan 4,94 mlrd so‘mga oshirildi.
+
+Oylik to‘lov 3.8 mln so‘mdan boshlab. Xon Saroy kompaniyasining Toshkent shahar Yashnobod tumanida joylashgan “Muhabbat Shahri” loyihasining yangi blokidan xonadonlarni boshlang‘ich to‘lov 53 mln so‘mdan, oylik to‘lov 3,8 mln so‘mdan boshlab xarid qiling. Xonadon bo‘yicha to‘liq ma’lumot olish: 715040400.
+
+11-iyun uchun dollarning rasmiy kursi 12 054,03 so‘m (+18,31 so‘m) hisoblanadi.
+
+“Aloqabank” sotilmasligi mumkin.
+
+Fitch O‘zbekiston kredit reytingi yaxshilanishi fonida 7 ta davlat bankining reyting prognozini ham “barqaror”dan “ijobiy”ga yangiladi. “Asakabank” va yaqinda UzNIF tarkibida birlamchi ommaviy joylashtiruvga chiqarilgan “O‘zsanoatqurilishbank” reyting prognozi o‘zgartirilmadi. Agentlik 2025-yilda yangi davlat vazifalarini olgani sababli endilikda “Aloqabank”ni xususiylashtirish imkoniyatiga shubha bilan qaramoqda. Fitch ta’kidlashicha, bankni sotish rejalari bekor qilinishi mumkin. Bundan tashqari, “Turonbank”ni xususiylashtirish ham boshqa yirik davlat banklari fonida kechikishi mumkinligi ta’kidlangan. “Turonbank” reytingi davlat banklari orasida bir pog‘ona pastroq – “BB-” darajasida qolmoqda. Bu bankning aniq siyosiy roli yo‘qligi va kapital yetarlilik darajasi pastligi bilan izohlangan. Rejaga ko‘ra, hukumat “Milliy bank”, “Agrobank” va “Xalq banki”dan tashqari barcha banklarni xususiylashtirmoqchi.
+
+Biroq, “O‘zbekiston-2030” strategiyasida davlat ixtiyorida qoladigan banklar soni 4 ta bo‘lishi belgilangan. Aftidan, to‘rtinchi bank “MKBank” emas “Aloqabank” bo‘ladi.
+
+Avtokreditlar arzonlashda, mikroqarzlar qimmatlashda davom etmoqda. Bu hafta e’lon qilingan ma’lumotlarga ko‘ra, O‘zbekiston banklarida avtokreditlarning o‘rtacha foiz stavkasi 4 oydan beri eng past darajaga tushmoqda. Hozirda avtomobil ishlab chiqaruvchilari bilan kam foizli takliflar ortidan o‘rtacha avtokredit foizi 21,5 foizgacha pastladi. Bir yil avval bu 24–25 foiz atrofida edi. Mikroqarzlar esa avtokreditlardan farqli ravishda ketma-ket 4-oy qimmatlamoqda. Natijada mikroqarzlar o‘rtacha foizi so‘nggi ikki oylik eng yuqori darajaga yetdi – 29,4 foiz.
+
+11-iyun kuni amal qiladigan dollar kursi 19–20 so‘m atrofida oshishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 12 030, Anorbank – 12 025, Asia Alliance Bank – 12 025, O‘zmilliybank – 12 020. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Anorbank – 12 050, Octobank – 12 050, Aloqabank – 12 060, Davrbank – 12 080. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Silk Road Night Run – Toshkentda unutilmas oqshom va yangi rekordlar va’da qilmoqda. Joriy yilning 16-iyun kuni Toshkentda, nufuzli xalqaro investitsiya forumi doirasida Silk Road Night Run yugurish marafoni bo‘lib o‘tadi. Yangi O‘zbekiston bog‘ining jozibali manzarasida bo‘lib o‘tadigan yugurish musobaqasi ishtirokchilarga o‘zgacha va yorqin taassurotlar taqdim etishni maqsad qilgan. Marafon soat 20:30 da start oladi. Yugurish marafoniga 500 ta o‘rin ajratilgan, avvalgi tadbirlar tajribasidan kelib chiqqan holda, joylar juda tez to‘ldirilishi kutilmoqda. Agar ishtirok etishni rejalashtirgan bo‘lsangiz, ro‘yxatdan o‘tishni kechiktirmasdan amalga oshiring.
+
+Ishtirokchilar o‘zlarining imkoniyatlariga mos ravishda 3 km yoki 10 km masofalardan birini tanlashlari mumkin.
+
+Tadbir O‘zbekiston Respublikasi Investitsiyalar, sanoat va savdo vazirligi, O‘zbekiston Respublikasi Prezidenti huzuridagi Xorijiy investorlar kengashi hamda Coca-Cola, DataVolt, Masdar, ODAS, Crowe, Tenge Bank, Veolia, Acwa, Calik, Orascom kabi xalqaro kompaniyalar ko‘magida o‘tkazilmoqda.
+
+Marafon davomida ishtirokchilar qulayligi uchun barcha sharoitlar yaratilgan.
+
+Zamonaviy kiyinish xonalari, xavfsiz saqlash kameralari va malakali tibbiy yordam punktlari sizning xizmatingizda bo‘ladi.
+
+Banklarda bo‘sh ish o‘rinlari. Kanal orqali ba’zi banklardagi bo‘sh ish o‘rinlari haqida ma’lumot berib bormoqdamiz. Bunda “hh.uz” portaliga joylashtirilgan vakansiyalardan foydalanilmoqda. “Anorbank”da hozirda 25 ta bo‘sh ish o‘rinlari bor. Ular orasida ma’lumotlar tahlilchisi, menejer yordamchisi, tizim tahlilchisi kabilar bor.
+
+Ombor xodimi, chatni qo‘llab-quvvatlash bo‘yicha mutaxassis, chakana savdo auditori va boshqa bir qancha yo‘nalishlarda xodimlar qidirilmoqda.
+
+“Agrobank”da ayni paytda 18 ta bo‘sh ish o‘rni bor.
+
+Ma’lumotlar bo‘yicha mutaxassis, mahsulot tahlilchisi, axborot xavfsizligi tizimlarini boshqarish bo‘limi bosh mutaxassisi va boshqa nomzodlar ishga taklif qilinyapti.
+
+“Hamkorbank”da hozirda umumiy 57 ta bo‘sh ish o‘rni bor. Ular orasida Android dasturchisi, axborot texnologiyalari auditori, ma’lumotlar tahlilchisi va boshqalar mavjud. “Infinbank”da ayni paytda 8 ta bo‘sh ish o‘rni bor. Operatsion xavf menejeri, ichki audit bo‘yicha mutaxassis, kassir va boshqa nomzodlar ishga taklif qilinyapti. Bular milliy to‘lov tizimlari bo‘yicha mutaxassis, axborot xavfsizligi metodisti, operatsion xavf menejeri va boshqa mutaxassislar. “Tenge bank”da ayni paytda 12 ta bo‘sh ish o‘rni bor. Auditor, axborot xavfsizligi metodisti, ma’lumotlar tahlilchisi va boshqa nomzodlar ishga taklif qilinyapti. Ichki audit departamenti katta auditori, biznes tahlilchisi, bosh ma’lumotlar bo‘yicha direktor va boshqa bir qancha vakansiyalar e’loni berilgan.
+
+“Ipak yo‘li banki” 21 nafar mutaxassis qidirmoqda – PHP dasturchisi, Android dasturchisi, tizim tahlilchisi va boshqalar. Dizayner, Java dasturchisi, PHP dasturchisi va boshqa bir qancha yo‘nalishlarda xodimlar qidirilmoqda. Bular strategik tahlil menejeri, axborot texnologiyalari bloki yordamchisi, tizim tahlilchisi, auditor va boshqalar.
+
+“Mikrokreditbank”da hozirda 5 ta bo‘sh ish o‘rni bor. Ular orasida Java dasturchisi, iOS dasturchisi, sun’iy intellekt muhandisi va boshqalar mavjud.
+
+Banklar joylashtirgan vakansiyalardan kelib chiqib, so‘nggi haftalarda dasturchilarga talab oshganini ko‘rish mumkin. Bundan tashqari “Paynet” va “Alif” kompaniyalari ham bir qancha vakansiyalar joylashtirgan. “Paynet”da hozirda 21 ta bo‘sh o‘rni mavjud. Bular firibgarlikka qarshi kurash bo‘yicha tahlilchi, C++ dasturchisi, Java dasturchisi va boshqalar. Marketing menejeri, ichki auditor, axborot xavfsizligi muhandisi kabi vakansiyalar joylashtirilgan.
+
+Uzcard Fintech League 2026 – mamlakatning bank, moliya va texnologiya sektori vakillaridan iborat 16 ta jamoani birlashtirgan korporativ futbol turnirining ikkinchi mavsumi nihoyasiga yetdi. Uch hafta davomida ishtirokchilar futbol maydonida g‘alaba uchun kurash olib bordilar, final uchrashuvlari esa 7-iyun kuni bo‘lib o‘tdi. Mavsum yakunlariga ko‘ra, Hayotbank g‘olib bo‘ldi, O‘zsanoatqurilishbank jamoasi ikkinchi o‘rinni, Orient Finans bank esa uchinchi o‘rinni egalladi. Turnir doirasida ilk bor PlayStation platformasidagi futbol simulyatori bo‘yicha Uzcard E-Fintech League ham o‘tkazildi. Debyut mavsumi g‘olibi UCMG jamoasi bo‘ldi.
+
+10-iyun uchun dollarning rasmiy kursi 12 035,22 so‘m (+21,82 so‘m) hisoblanadi.
+
+Adam Sentpeteri “Ipoteka bank” Boshqaruv raisi vazifasini bajaruvchi etib tayinlandi. Bu haqda bank kuzatuv kengashi yig‘ilishida qaror qabul qilindi. Sentpeteri bungacha 2023-yil iyuldan beri “Ipoteka bank” Boshqaruv raisi o‘rinbosari va bankning Strategiya va moliya bo‘limi rahbari sifatida ishlab kelayotgan edi. Avvalroq 2024-yil yozidan beri “Ipoteka bank”ni boshqarib kelgan Sandro Rtveladze lavozimidan ketgandi.
+
+1Fit va Push30 O‘zbekistonda qancha daromad qilyapti? Push30 daromadi esa 2 barobar oshib, 23 mlrd so‘mga yetdi.
+
+Foyda bo‘yicha 1Fit o‘tgan yilni 34,7 mlrd so‘m sof foyda bilan yakunladi.
+
+2024-yilda platforma 9 mlrd so‘mdan oshiq zarar ko‘rgandi. Push30 esa faoliyat ko‘rsatishni boshlagan 2023-yildan beri zararda ishlamoqda. 2025-yilda uning zarari ancha kamayib, qariyb 300 mln so‘mni tashkil qildi. 1Fit O‘zbekistonda biroz ertaroq – 2022-yildan beri faoliyat olib boradi.
+
+Platforma fitnes markazlarini bitta ilova ostida birlashtiradi.
+
+Push30 esa ko‘proq korporativ mijozlarga e’tibor qaratadi.
+
+1Fit bozorga ertaroq kirib kelgani uchun katta daromad qilayotgan bo‘lsa, Push30 tezroq o‘sish ko‘rsatmoqda. Push30 Ozarbayjonda tashkil topgan bo‘lsa, 1Fit Qozog‘iston startapi hisoblanadi.
+
+10-iyun kuni amal qiladigan dollar kursi 21–22 so‘m atrofida oshishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: O‘zmilliybank – 12 000, Asakabank – 11 990, MKBank – 11 990, Agrobank – 11 980. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Anorbank – 12 020, Apexbank – 12 020, Tengebank – 12 020, Octobank – 12 040. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Blogerlar uchun soliq nazorati kuchaymoqda. So‘nggi paytlarda Soliq qo‘mitasi blogerlar faoliyatiga alohida e’tibor qaratmoqda. O‘tkazilgan tahlillarga ko‘ra ayrim kontent yaratuvchilar reklama va hamkorliklardan daromad olayotgan bo‘lsa-da, faoliyatini to‘liq rasmiylashtirmagan yoki daromadlarini tegishli tartibda ko‘rsatmagan. Reklama, hamkorlik yoki boshqa manbalardan daromad olayotgan bo‘lsangiz, faoliyatingiz qonunchilik talablariga mos bo‘lishi kerak. Aks holda, kelajakda daromadlarning kelib chiqishi, soliqlar va hisobotlar bo‘yicha muammolar paydo bo‘lishi mumkin.
+
+Shu sababli ko‘plab blogerlar faoliyatini rasmiylashtirishni afzal ko‘rmoqda. Kontent yaratuvchilar ushbu jarayonlarning barchasini boshqa platformalar qatorida maxsus Blogix.uz platformasi orqali 1 daqiqada amalga oshirishlari mumkin: o‘zini o‘zi band qilgan shaxs sifatida ro‘yxatdan o‘tish, to‘lovlarni rasmiy ravishda bank kartasiga qabul qilish, ortiqcha qog‘ozbozliksiz ishlash, soliq idoralariga qatnamasdan faoliyat yuritish, daromadlar bo‘yicha ortiqcha xavotirlardan xalos bo‘lish mumkin. Faoliyatni rasmiylashtirish uchun: blogix.uz/blogger.
+
+Didox, iHamkor va boshqalar: O‘zbekistonda yana bir ekotizim paydo bo‘lmoqda. Didox asoschisi Asqar Ismoilov o‘zining Facebook sahifasida Aloqa Finance faktoring tashkilotining 90 foizini sotib olganini ma’lum qildi. Bir necha yil avval deyarli bo‘lmagan faktoring bozori hozirda jadal rivojlanmoqda. Deyarli har oy avvalgisiga nisbatan ko‘proq faktoring xizmatlari ko‘rsatilmoqda. 2026-yil I chorakning o‘zida bozor 75 foizga o‘sib, 2,3 trln so‘mga yetdi. Faktoring xizmatlarining yarmidan ko‘pi raqamli platformalar orqali amalga oshirilmoqda. Buning 48 foizi Finmakon’ga to‘g‘ri keladi. Shu tariqa Asqar Ismoilovga tegishli kompaniyalar soni yana bittaga ko‘paydi: Venkon – biznes jarayonlari avtomatizatsiyasi, Didox – B2B elektron hujjat aylanishi, iHamkor – biznes tahlili va ma’lumotlar, Finmakon – faktoring uchun platforma, Aloqa Finance – faktoring tashkiloti.
+
+Ko‘z oldimizda yangi va jiddiy ekotizim yaratilmoqda.
+
+9-iyun uchun dollarning rasmiy kursi 12 013,4 so‘m (-36,14 so‘m) hisoblanadi.
+
+Zaxiralarda oltin hajmi rekord darajaga yetdi – 423 tonna. 1-iyun holatiga ko‘ra, O‘zbekistonning xalqaro zaxiralari 300 mln dollardan biroz qisqarib, 70,6 mlrd dollarni tashkil qildi. Bunda oltin zaxiralari 61,6 mlrd dollardan 61,44 mlrd dollarga, xorijiy valyutadagi zaxiralar esa 8,72 mlrd dollardan 8,57 mlrd dollarga pasaydi. Shunga qaramay, oltinning fizik hajmi 9 tonnaga oshib, 423 tonnaga yetdi – bu rekord. Zaxira aktivlarining 87 foizi oltinga to‘g‘ri kelmoqda. May oyida oltin narxining pasayishi zaxiralarga 1,5 mlrd dollar zarar keltirgan.
+
+Eng muhim o‘zgarish qimmatli qog‘ozlar bilan sodir bo‘ldi.
+
+Oy davomida ularning qiymati 1,55 mlrd dollardan 1,85 mlrd dollargacha ko‘tarildi. Qimmatli qog‘ozlarga investitsiya bundan roppa-rosa 2 yil avval 35 mln dollar bilan boshlangandi.
+
+Venchur kompaniyalar soni yana bittaga ko‘paydi. O‘zbekistonda yana bir yangi venchur kompaniya – Paynet Venture Vectors MChJ ochildi. Bu Paynet kompaniyasiga aloqador to‘rtinchi kompaniyaga aylandi – Humo, Paynet Crypto va Futherit ham bor. Paynet Venture Vectors 1 mlrd so‘mlik ustav kapitali bilan tashkil qilinmoqda. Ma’lumot uchun, Paynet kompaniyasining o‘zi uch oyda 449,5 mlrd so‘mlik rekord darajada foyda olgandi. Umuman olganda, so‘nggi yillarda bank va fintex sektori vakillari bir nechta venchur kompaniyalari ochdi.
+
+Albatta, ulardan eng faoli “Aloqabank” ochgan Aloqa Ventures bo‘lib turibdi. Bank bu yo‘nalishda Aloqa Ventures-2 venchur kompaniyasini ham tashkil qilgan. United Ventures esa 7 ta davlat banki (O‘zsanoatqurilishbank, Agrobank, MKBank, Asakabank, Xalq banki, Milliy bank, Turonbank) tomonidan 2025-yil boshida ochilgandi.
+
+Bu banklarning ayrimlari alohida venchur kompaniyalari ham ochgan yoki buni reja qilmoqda. Shuningdek, IT Park Ventures, Imkon Ventures, UzVC Ventures va Yoshlar Ventures faol ishlab kelmoqda. Banklar va fintex kompaniyalari endi nafaqat kredit berish, balki startaplarga sarmoya kiritishga ham o‘tmoqda. Bu ko‘proq davlat tashkilotlari orqali amalga oshirilayotgan bo‘lsa-da, sekinlik bilan xususiy kompaniyalar ham kirib kelmoqda. Faqat bozorga endi ko‘proq muvaffaqiyatli exit’lar kerak.
+
+Yangi avtomobil orzusidamisiz? Chery bilan bu endi yanada oson! Zamonaviy va ishonchli Arrizo 8 Hybrid va Tiggo 7 Pro modellariga yangi shartlar asosida ega bo‘ling: yillik stavka – 0%, oylik to‘lov – atigi 2 299 333 so‘m, muddatli to‘lov – 5 yilgacha. Chery bilan har bir yo‘l yanada xavfsiz, qulay va zavqli. O‘z modelingizni tanlang! Batafsil ma’lumot uchun qo‘ng‘iroq qiling: +998555009055, cheryauto.uz.
+
+9-iyun kuni amal qiladigan dollar kursi 28–29 so‘m atrofida pasayishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 12 040, Turonbank – 12 040, MKBank – 12 040, O‘zmilliybank – 12 040. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Apexbank – 12 080, Kapitalbank – 12 090, Tengebank – 12 090, O‘zsanoatqurilishbank – 12 100. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Inflyatsiya 5,5 foizgacha pasaydi. May oyida O‘zbekistonda yillik inflyatsiya 5,5 foizni tashkil qildi. Bu rekord darajada past ko‘rsatkich. Yillik inflyatsiya aprel oyida 7 foiz, o‘tgan yilning may oyida esa 8,7 foiz edi.
+
+Oy davomida oziq-ovqat mahsulotlaridan go‘sht eng ko‘p qimmatladi. Suyaksiz mol go‘shti narxi 3,6 foizga, suyakli mol go‘shti va qo‘y go‘shti esa 2,9 foizga ko‘tarildi. Markaziy bankning maqsadi inflyatsiyani 5 foizga tushirish hisoblanadi. Biroq, yil oxiriga kelib inflyatsiya 6,5 foiz atrofida bo‘lishi kutilmoqda. Kelgusi oylarda yillik narxlar o‘sishi yuqoriroq bo‘lishi mumkin. Prognozlarga ko‘ra, 5 foizlik stabil inflyatsiyaga 2027-yil oxiridan boshlab erishish mumkin bo‘ladi.
+
+8-iyun uchun dollarning rasmiy kursi 12 049,44 so‘m (+52,23 so‘m) hisoblanadi.
+
+O‘zbekiston terma jamoasiga birgalikda muxlislik qilamiz. Bu sport hodisasi o‘zbek futboli tarixida alohida o‘rin egallaydi. Ilk bor O‘zbekiston milliy terma jamoasi jahon chempionatiga yo‘l olib, xalqaro maydonda butun mamlakatimiz, xalqimizning matonati, irodasi va g‘alabaga bo‘lgan intilishini namoyon etadi. Barchamiz – stadionlarda, ekran qarshisida, oila davrasida va do‘stlar bilan birga o‘z jamoamiz atrofida birlashamiz. Biz ushbu hayajonli lahzalarni birgalikda his qilamiz, har bir o‘yin uchun jon kuydiramiz va O‘zbekistonning barcha muxlislari kabi terma jamoamizga ishonamiz. Jamoamizni so‘nggi hushtak chalingunicha qo‘llab-quvvatlaymiz, yutuqlaridan quvonamiz va unga bo‘lgan ishonchimizni bir lahzaga bo‘lsa-da so‘ndirmaymiz. Zero, bu shunchaki futbol emas. Bu – barchamizni birlashtirgan milliy iftixor onidir.
+
+O‘zbekiston Milliy banki – doimo siz bilan birga.
+
+Yil boshidan beri poytaxtda uylar narxi qanday o‘zgardi? Toshkentda 2026-yilning dastlabki 5 oyida ko‘p qavatli uylardagi xonadonlarning o‘rtacha narxi 3 foizga oshdi. 1 kv metr uchun o‘rtacha narx 16,9 mln so‘mni tashkil qilmoqda.
+
+Shayxontohur tumanida bu ko‘rsatkich 25 mln so‘mgacha o‘sdi. Yanvarga nisbatan eng yuqori o‘sish Olmazor va Yakkasaroy tumanlarida kuzatildi. Sergeli va Yangihayot tumanlarida esa narx deyarli o‘zgarmadi.
+
+Hovli uylar narxi esa poytaxt bo‘yicha o‘rtacha 2,3 foizga qimmatladi. 1 sotix uchun hovlilarning o‘rtacha narxi 1 mlrd so‘mga yaqinlashib qolgan. Eng qimmat hovlilar kutilganidek Mirzo Ulug‘bek tumanida joylashgan – 1 sotix uchun 1,7 mlrd so‘m. Hovlilar narxi eng ko‘p Mirobodda (+6,6 foiz) oshgan bo‘lsa, Sergeli va Yangihayot tumanlarida (-3,1 foiz) narxlar pasayishi qayd etildi. Noturar obyektlar narxi esa biroz sekinroq, 1,9 foizga ko‘tarildi. Noturar joylar Mirzo Ulug‘bek (24,4 mln), Mirobod (22,6 mln) va Yakkasaroy (21,8 mln) tumanlarida boshqa hududlarga nisbatan qimmatroq shakllanmoqda.
+
+Ma’lumotlarni Ko‘chmas mulkni ommaviy baholash markazi taqdim qildi. Bu davomiy bo‘lishini kutib qolamiz.
+
+Honor yangi smartfon modelini taqdim qildi. Yangi Honor 600 Pro foydalanuvchilar uchun sun’iy intellektga asoslangan yangi imkoniyatlarni taklif qilmoqda. Yangilangan sun’iy intellekt Image to Video 2.0 texnologiyasi yordamida oddiy suratlarni bir necha soniya ichida jonli va ta’sirchan videolarga aylantirish mumkin. Bu esa kontent yaratish jarayonini yanada oson va qiziqarli qiladi. Honor bilan ijodkorlikning yangi davrini qarshi oling!
+
+TBC OLX’ni rasman sotib oldi. Raqobat qo‘mitasi tomonidan “TBC Bank” guruhiga aloqador kompaniyaning “OLX Classifieds”ni sotib olishi bo‘yicha iqtisodiy konsentratsiya bitimiga rozilik berildi.
+
+8-iyun kuni amal qiladigan dollar kursi 52–53 so‘m atrofida oshishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 11 995, Anorbank – 11 990, Asakabank – 11 990, Trastbank – 11 990. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Asia Alliance Bank – 12 040, Hayotbank – 12 040, Tengebank – 12 040, O‘zsanoatqurilishbank – 12 050. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Agrobank – futbol bo‘yicha Jahon chempionatining bosh homiysi. O‘zbekiston bo‘ylab namoyish etiladigan barcha translyatsiyalar bank homiyligi yordamida amalga oshiriladi. Agrobank nafaqat futbolni qo‘llab-quvvatlamoqda, balki O‘zbekistonning ilk mundiali hayajonini har bir xonadonga yetkazishga hissa qo‘shmoqda.
+
+WB Taxi eng ko‘p yuklab olingan ilovalar qatorida. May oyida O‘zbekistonda eng ko‘p yuklab olingan ilovalar ro‘yxati e’lon qilindi.
+
+Yetakchilar orasida katta o‘zgarish bo‘lmadi. O‘zbekiston ilovalari orasida MyGov va Soliq ilovalari yetakchilikni saqlab qoldi. Umumiy ilovalar orasida esa Max birinchi o‘rinda turibdi. Bu ro‘yxatga yangi nom sifatida WB Taxi qo‘shildi.
+
+Taksi xizmati bir necha oylik yopiq faoliyatdan so‘ng ommaviy ishlashga o‘tdi va dastlabki natijalar yomon emas.
+
+Kompaniya qisqa vaqt ichida bozorda o‘z o‘rnini egallashga urinyapti.
+
+Bonus tizimi, ommaviy reklama va brend yozuviga ega avtomobillar uchun katta mablag‘ sarflanyapti. Ammo asosiy savol – bu sur’atni qancha vaqt ushlab tura olish. Aynan shu omil Yandex bilan raqobat taqdirini belgilaydi.
+
+Hozircha, WB Taxi yomon natija ko‘rsatmayapti.
+
+5-iyun uchun dollarning rasmiy kursi 11 997,21 so‘m (+26,53 so‘m) hisoblanadi.
+
+Uzcard to‘lov tizimi 2026-yil 2–4-iyun kunlari Amsterdam shahrida o‘tkazilayotgan Money20/20 Europe 2026 xalqaro forumida ishtirok etmoqda. Ushbu tadbir bank sektori vakillari, fintex kompaniyalari, investorlar hamda butun dunyodan texnologik yetakchilarni birlashtiradi. Forum doirasida Uzcard O‘zbekiston milliy to‘lov infratuzilmasining rivojlanish yo‘nalishlarini taqdim etmoqda hamda xalqaro hamkorlar bilan uchrashuvlar o‘tkazmoqda. Kompaniya stendida raqamli iqtisodiyot va zamonaviy to‘lov servislarini rivojlantirishga qaratilgan Plum Tech, ERA, ATTO va BTech yechimlari ham namoyish etilmoqda.
+
+Mobiuz eng yirik sotuvga aylandi. AQSh tomoni bilan Mobiuz o‘rtasidagi bitim O‘zbekiston uchun yangi tarixdagi eng katta xususiylashtirish kelishuviga aylandi. Bungacha Vengriyaning OTP Group kompaniyasi tomonidan “Ipoteka-bank”ning sotib olinishi eng yirik bitim hisoblanardi. Bankning umumiy qiymati 324 mln dollarga baholangan. Endi esa Mobiuz’ning 100 foizi uchun McKim and Company hamda JVR Enterprises konsorsiumi 351 mln dollar to‘lamoqda. iHamkor.uz’ga ko‘ra, aloqa operatori 2025-yilda 173,6 mlrd so‘m yoki taxminan 14,5 mln dollar sof foyda olgan. Shunday qilib, kompaniya yillik sof foydasining qariyb 24 barobariga sotilmoqda.
+
+Mobiuz 351 mln dollarga sotildi. Mobiuz xalqaro xususiylashtirish jarayonlari yakunlandi. Uni 351 mln dollar JVR Enterprises MChJ sotib oldi. Kompaniyaga 500 mln dollargacha investitsiya kiritilishi mumkin.
+
+5-iyun kuni amal qiladigan dollar kursi 24–25 so‘m atrofida oshishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 11 970, Turonbank – 11 970, Anorbank – 11 965, Asakabank – 11 960. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Asakabank – 12 000, Agrobank – 12 010, Infinbank – 12 020, Hayotbank – 12 020. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Fitch O‘zbekiston reytingini yaxshiladi. Fitch xalqaro reyting agentligi O‘zbekiston kredit reytingi kutilmasini “barqaror”dan “ijobiy”ga oshirdi. Kredit reytingi “BB” darajasida qoldi. Bu ko‘rsatkich 2025-yilda “BB-”dan “BB” darajasiga oshgandi. Agentlik “BB” reytingini O‘zbekistonning davlat qarzining yalpi ichki mahsulotga nisbatan pastligi, katta tashqi buferlar va yuqori o‘sish salohiyati bilan izohlamoqda. Aholi jon boshiga to‘g‘ri keladigan yalpi ichki mahsulotning nisbatan pastligi, yuqori xomashyoga bog‘liqlik va yuqori inflyatsiya esa bunga qarama-qarshi qayd etib o‘tilgan. Prezident administratsiyasi rahbari Saida Mirziyoyeva Fitch reytingi yaxshilanishi mamlakatga investorlar tomonidan bildirilgan ishonch belgisi ekanini ta’kidladi.
+
+4-iyun uchun dollarning rasmiy kursi 11 970,68 so‘m (+36,04 so‘m) hisoblanadi.
+
+Avtokreditlar foizi 3 haftadan beri minimalga tushmoqda. Banklarda avtokreditlarning o‘rtacha foiz stavkasi 21,7 foizgacha pasaydi. Bu oxirgi yillardagi eng past ko‘rsatkich. Avtokreditlar foizi bu minimalga oxirgi 3 haftadan beri eng past darajaga tushib kelmoqda. Avtokreditlar foizi pasayishiga banklar va ishlab chiqaruvchilar birgalikda taklif qilib kelayotgan kam foizli kreditlar ham sabab bo‘lyapti. Mikroqarzlarning o‘rtacha foizi esa deyarli o‘zgarmasdan 29 foiz atrofida qolmoqda.
+
+Chery Arrizo 6 Pro oyiga atigi 1,600,000 so‘mdan boshlab foizsiz muddatli to‘lovga! Zamonaviy va shahar uchun qulay sedanni foydali shartlarda xarid qiling: muddat – 60 oygacha (5 yil), oylik to‘lov – 1,600,000 so‘mdan boshlab, yillik stavka – 0%. Avtomobil metanga moslashtirilgan. Rasmiy hamkor tomonidan gazballon uskunasi o‘rnatilganda, zavod avtomobil uchun kafolatni saqlab qoladi – 5 yil yoki 150 000 km. Batafsil ma’lumot uchun qo‘ng‘iroq qiling: +998555009055, cheryauto.uz.
+
+Islomiy banklar uchun reglament ishlab chiqilmoqda. Markaziy bank islomiy bank faoliyatiga ruxsat beruvchi qonun loyihasini jamoatchilik muhokamasiga qo‘ydi. Qonun bilan bank faoliyati tushunchasiga islomiy bank ham qo‘shilmoqda. Endi oddiy bank litsenziyasi bilan bir qatorda islomiy bank litsenziyasi ham alohida ko‘rib chiqiladi. Loyiha bilan islomiy bank va mikromoliya bank uchun kadrlar bo‘yicha qattiq talablar qo‘yilmoqda. Bankning rahbar xodimlari va islomiy moliya kengashi a’zolari uchun ish tajribasi, bilim, mustaqil fikr, vaqt yetarliligi, jamoaviy yaroqlilik, arab tilini bilish, davlat tilini bilish, hatto ayrim hollarda AAOIFI sertifikatlari kabi mezonlar belgilanyapti. Islomiy bank ochish va bank ochish uchun litsenziya to‘lovlari alohida undirilishi qayd etilmoqda. Bank yoki mikromoliya banki ustav kapitalining 0,1 foizi, har bir litsenziya turi uchun alohida to‘lashi kerak bo‘ladi. Ya’ni banklar islomiy moliyalashtirishga o‘tish uchun kamida 500 mln so‘m (banklarda ustav kapitali kamida 500 mlrd so‘m) litsenziyaga to‘laydi.
+
+Sal avval mamlakatda islomiy banklar faoliyatini yo‘lga qo‘yish bo‘yicha qonun qabul qilingandi. O‘zbekistonda birinchi islomiy bank 2027-yilda ochilishi kutilmoqda.
+
+4-iyun kuni amal qiladigan dollar kursi 35–36 so‘m atrofida oshishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Turonbank – 11 930, MKBank – 11 930, O‘zmilliybank – 11 920, Infinbank – 11 920. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Asakabank – 11 950, Infinbank – 11 970, Agrobank – 11 980, Kapitalbank – 11 980. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Qaysi ilovalar orqali komissiyasiz pul o‘tkazsa bo‘ladi? Asia Alliance Bank’ning Aliance Pay ilovasi – 10 mln so‘mgacha; “Trastbank”ning Trastpay ilovasi – 10 mln so‘mgacha; Open bank ilovasi orqali – 6 mln so‘mgacha; “Biznesni rivojlantirish banki”ning Biznesni rivojlantirish banki ilovasi – 5 mln so‘mgacha; “Mikrokreditbank”ning Mavrid ilovasi – 5 mln so‘mgacha; “Hamkorbank”ning Hamkor ilovasi – 5 mln so‘mgacha; SelloPay ilovasi – 5 mln so‘mgacha; “Davrbank”ning Davr Mobile 2.0 ilovasi – 3,5 mln so‘mgacha; “Turonbank”ning MyTuron ilovasi – 3 mln so‘mgacha; “Milliy bank”ning Milliy ilovasi – 3 mln so‘mgacha; Alif ilovasi – 1 mln so‘mgacha; OQ ilovasi – 1 mln so‘mgacha. TBC Bank’ning Salom kartasi bilan TBC ilovasida komissiyasiz o‘tkazmalarni amalga oshirish mumkin. Uzum Bank esa Uzum kartasi orqali 100 mln so‘mgacha komissiyasiz pul o‘tkazishni taklif qilyapti.
+
+Click ilovasida “Mening oilam” bo‘limida oila a’zolaringiz o‘rtasida istalgancha pulni komissiyasiz o‘tkazsangiz bo‘ladi. Deyarli barcha banklarda Humodan Humoga pul o‘tkazmalari bepul hisoblanadi. Bank o‘z kartalari orasidagi o‘tkazmalar ham aksariyat banklarning ilovasida foizsiz yoki kam foiz bilan amalga oshiriladi.
+
+Ilovalarni Google Play va App Store’dan yuklab olish mumkin.
+
+2-iyun: banklararo to‘lovlarni qabul qilish 18:00 gacha uzaytirildi.
+
+Dollar yana tushdi. 3-iyun uchun dollarning rasmiy kursi 11 934,64 so‘m (-14,39 so‘m) hisoblanadi.
+
+Kredit taklifini birdaniga bir nechta bankdan olish mumkin bo‘ladi.
+
+26-may kuni Prezidentning moliyaviy xizmatlar ommabopligini oshirish bo‘yicha qarori qabul qilindi. Unda biznes uchun bir qancha yangiliklar bor. 2026-yil 1-iyulga qadar kredit olish uchun ariza berish va bu ariza bo‘yicha bir nechta banklarning taklifini olish imkonini beruvchi raqamli moliyaviy platforma ishga tushiriladi. Bunda kredit berish jarayonini tashkil qilish uchun kichik va o‘rta biznes haqidagi ma’lumotlar hukumat portalidan olinadi va banklarga taqdim qilinadi. 2026-yil 1-dekabrdan boshlab platformada sun’iy intellekt asosida muqobil skoring modeli joriy qilinadi. 2026-yil 1-iyuldan boshlab ijobiy kredit tarixiga ega tadbirkorlar uchun mikrokreditning garovsiz qismi 100 mln so‘mdan 200 mln so‘mgacha oshiriladi. “Tadbirkorlikni rivojlantirish kompaniyasi” kichik biznes vakillariga kredit miqdoridan qat’iy nazar, uning 5 mlrd so‘mgacha qismi uchun foiz xarajatlarini qoplab beradi. Shuningdek, Tadbirkorlikni rivojlantirish kompaniyasi har yili yuqori ko‘rsatkichli 100 nafar tadbirkorlarga raqamlashtirish, xalqaro standartlar va yashil texnologiyalarni joriy etish bilan bog‘liq xarajatlar uchun 300 mln so‘mgacha grant ajratadi.
+
+3-iyun kuni amal qiladigan dollar kursi 9–10 so‘m atrofida pasayishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Infinbank – 11 940, MKBank – 11 940, O‘zmilliybank – 11 920, Trastbank – 11 920. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Octobank – 11 960, Xalq banki – 11 960, Anorbank – 11 960, Asakabank – 11 960. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.
+
+Markaziy bank bolalar kuniga bag‘ishlab komiks chiqardi. Komiks orqali bolalar internetda xavfsiz harakat qilish, shaxsiy ma’lumotlarni himoya qilish, firibgarlikdan ehtiyot bo‘lish va raqamli moliyaviy xizmatlardan to‘g‘ri foydalanish haqida bilib olishlari mumkin.
+
+2-iyun uchun dollarning rasmiy kursi 11 949,03 so‘m (-52,91 so‘m) hisoblanadi.
+
+Inflyatsiya 2029-yilda ham 5 foizga tushmasligi mumkin. Markaziy bank inflyatsiya prognozlari bo‘yicha uch xil ssenariyni o‘z ichiga olgan kutilmalarni taqdim qildi. Asosiy ssenariy bo‘yicha 5 foizlik inflyatsiyaga 2027-yilning 4-choragida erishiladi. Optimistik ssenariyda esa 2027-yil yakunida inflyatsiya 4,9 foiz bo‘ladi. Biroq, xatarli ssenariyga ko‘ra yillik narxlar o‘sishi 2028-yil oxirida 5 foizdan yuqori bo‘ladi. Xatarli ssenariy aslida haqiqatga yaqinroq ko‘rinmoqda. Moliya sohasi ekspertlarining yarmidan ko‘pi 5 foizlik inflyatsiyaga 2028–2029-yillarda erishish mumkin deb ishonmoqda.
+
+Toshkentda uylar narxi Yevropa shaharlari bilan tenglashib bormoqda. Sezyapsizmi, yoshlar qanchalik ko‘p ishlamasin, shaxsiy kvartira xarid qilish yil sayin qiyinlashyapti. Yangi uylar ko‘payyapti, ammo uyli bo‘lish osonlashmayapti. Nima uchun poytaxtda har qadamda yangi uylar qurilayotgan bir paytda, oddiy yosh oilaga uy olish tobora imkonsiz bo‘lib bormoqda? Nega uy-joy narxlari odamlarning real daromadidan butunlay uzoqlashib ketdi?
+
+2-iyun kuni amal qiladigan dollar kursi 28–29 so‘m atrofida pasayishi prognoz qilinmoqda. Banklarga dollarni sotish bo‘yicha eng yaxshi kurslar: Asia Alliance Bank – 11 970, Trastbank – 11 970, Asakabank – 11 970, MKBank – 11 970. Banklardan dollarni sotib olish bo‘yicha eng yaxshi kurslar: Octobank – 12 020, Anorbank – 12 020, Apexbank – 12 020, Asakabank – 12 030. Kun davomida kurs o‘zgarishi mumkin. Aniq kurs uchun banklarning rasmiy saytiga tashrif buyuring.

@@ -1,0 +1,20 @@
+# Sinonimlar lug'ati. Har bir qatorda bir guruh, so'zlar vergul bilan ajratiladi.
+# Guruhdagi barcha so'zlar birinchi so'zga tenglashtiriladi.
+# So'zlarni istalgan shaklda yozish mumkin: ular lemmatizator orqali lemmaga keltiriladi.
+# '#' bilan boshlangan qatorlar izoh hisoblanadi.
+katta, ulkan, buyuk, yirik
+kichik, mitti, kichkina
+chiroyli, go'zal, ko'rkam, xushro'y
+yaxshi, zo'r, a'lo, durust
+yomon, xunuk
+tez, chaqqon, jadal
+o'qituvchi, ustoz, muallim
+talaba, student
+bola, farzand
+aytmoq, demoq, gapirmoq, so'zlamoq
+o'rganmoq, o'zlashtirmoq
+mashhur, taniqli, nomdor
+uy, xonadon, kulba
+yo'l, ko'cha
+ilm, fan, bilim
+mamlakat, davlat, yurt, vatan

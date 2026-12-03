@@ -1,0 +1,6 @@
+streamlit>=1.50
+scikit-learn
+numpy
+pandas
+altair
+openpyxl

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dastur yaratadigan kesh fayllari (avtomatik qayta yaratiladi)
+indeks_kesh.pkl
+*_kesh.json
+
+# Streamlit maxfiy sozlamalari
+.streamlit/secrets.toml
+
+# Tizim fayllari
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+
+# Korpusni GitHub'ga yuklamaslik kerak bo'lsa, keyingi qatordagi # belgisini olib tashlang:
+# korpus/

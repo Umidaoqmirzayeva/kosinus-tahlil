@@ -1,0 +1,73 @@
+# Kosinus Tahlil
+
+O'zbek tilidagi matnlarning **kosinus o'xshashligini** (cosine similarity) 0% dan 100% gacha aniqlovchi veb-tizim.
+Matnlar lemmatizator yordamida lemmaga keltiriladi, korpus asosida TF-IDF vaznlari hisoblanadi va ikki vektor
+orasidagi burchak kosinusi topiladi. Loyiha kompyuter lingvistikasi yo'nalishida bajarilgan.
+
+## Imkoniyatlar
+
+| Bo'lim | Vazifasi |
+|---|---|
+| **Bosh sahifa** | Korpus statistikasi va tezkor solishtirish |
+| **Ikki matn** | Ikki matnni solishtirish: foiz, shkala, TF-IDF vektorlari, morfologik tahlil, har bir so'zning o'xshashlikka hissasi |
+| **Antiplagiat** | Bitta matnni ko'plab fayllar (.txt, .docx, .xlsx) bilan solishtirish va reyting |
+| **Gaplar xaritasi** | Gaplar darajasidagi o'xshashlik issiqlik xaritasi (heatmap) |
+| **Indekslash** | Korpusning lemma va so'z shakli indeksi, konkordans, AND / OR qidiruv |
+| **Sinonimlar** | Sinonimlar lug'atini tahrirlash (`sinonimlar.txt`) |
+| **Lemma tuzatish** | Lemmatizator xatolarini avtomatik va qo'lda tuzatish (`lemma_tuzatish.txt`) |
+
+Qo'shimcha: kirill yozuvini lotinga avtomatik o'girish, unigramma / bigramma rejimi, TF yoki TF-IDF vazni,
+kunduzgi va tungi rejim, natijalarni CSV ga yuklab olish.
+
+## Usul
+
+1. **Oldindan qayta ishlash:** kichik harfga o'tkazish, tutuq belgilarini (o‘, oʻ, o') bir xil ko'rinishga keltirish,
+   kirill → lotin.
+2. **Lemmatizatsiya:** har bir so'z o'zbek tili lemmatizatori orqali lemmaga keltiriladi (`kitoblarni → kitob`).
+3. **Vektorlashtirish:**
+
+   TF = n / jami so'zlar,  IDF = ln(N / DF),  TF-IDF = TF × IDF
+
+4. **Kosinus o'xshashlik:**
+
+   cos(A, B) = (A · B) / (‖A‖ × ‖B‖), natija × 100%
+
+## O'rnatish va ishga tushirish
+
+Talab: **Python 3.10+** ([python.org](https://www.python.org/downloads/), o'rnatishda "Add Python to PATH" ni belgilang).
+
+**Windows:** `ISHGA_TUSHIRISH.bat` faylini ikki marta bosing. Birinchi marta kutubxonalar avtomatik o'rnatiladi.
+
+**Istalgan tizimda (terminal orqali):**
+
+```bash
+git clone https://github.com/<foydalanuvchi>/kosinus-tahlil.git
+cd kosinus-tahlil
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Brauzerda `http://localhost:8501` manzili ochiladi.
+
+## Loyiha tuzilishi
+
+```
+app.py                 asosiy dastur (Streamlit veb-interfeys)
+panel.py               o'zbek tili lemmatizatori (lug'at fayl ichiga joylangan)
+korpus/                IDF va indeks uchun matnlar korpusi (.txt / .docx)
+sinonimlar.txt         sinonimlar lug'ati
+lemma_tuzatish.txt     lemma xatolarini qo'lda tuzatish ro'yxati
+requirements.txt       kerakli kutubxonalar
+.streamlit/config.toml interfeys ranglari
+ISHGA_TUSHIRISH.bat    Windows uchun bir bosishda ishga tushirish
+```
+
+## Texnologiyalar
+
+Python · Streamlit · scikit-learn · NumPy · pandas · Altair
+
+## Cheklovlar
+
+- Kosinus o'xshashlik so'zlarning ma'nosini emas, shaklini (lemmasini) solishtiradi; sinonimlar faqat
+  `sinonimlar.txt` dagi guruhlar orqali hisobga olinadi.
+- Lemmatizator qoidalarga asoslangan, ba'zi so'zlarda xato qilishi mumkin; ular `lemma_tuzatish.txt` orqali tuzatiladi.

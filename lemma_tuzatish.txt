@@ -1,0 +1,9 @@
+# Lemma tuzatish ro'yxati.
+# 1) Kesilmasligi kerak bo'lgan asos so'z (bitta so'z):
+#      bola      ->  bolalar, bolasi, bolaga  =>  bola
+# 2) Aniq moslash:  so'z = lemma
+#      dedi = de
+# '#' bilan boshlangan qatorlar izoh hisoblanadi.
+bola
+ona
+ota
