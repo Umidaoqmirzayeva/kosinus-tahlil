@@ -1,10 +1,11 @@
 # Kosinus Tahlil
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Umidaoqmirzayeva/kosinus-tahlil?quickstart=1)
+**Saytni ochish:** https://umidaoqmirzayeva.github.io/kosinus-tahlil/
 
-**Brauzerda ochish:** yuqoridagi «Open in GitHub Codespaces» tugmasini bosing → **Create codespace**.
-Dastur GitHub serverida o'zi o'rnatiladi va 1–3 daqiqadan so'ng yangi oynada ochiladi
-(keyingi safarlar tezroq). Kompyuterga hech narsa o'rnatish shart emas.
+Tizim to'liq brauzerda ishlaydi: Python yoki dastur o'rnatish shart emas, telefonda ham ochiladi.
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Umidaoqmirzayeva/kosinus-tahlil?quickstart=1)
+— Streamlit (Python) versiyasini GitHub serverida ishga tushirish.
 
 O'zbek tilidagi matnlarning **kosinus o'xshashligini** (cosine similarity) 0% dan 100% gacha aniqlovchi veb-tizim.
 Matnlar lemmatizator yordamida lemmaga keltiriladi, korpus asosida TF-IDF vaznlari hisoblanadi va ikki vektor
@@ -61,7 +62,11 @@ Brauzerda `http://localhost:8501` manzili ochiladi.
 ## Loyiha tuzilishi
 
 ```
-app.py                 asosiy dastur (Streamlit veb-interfeys)
+index.html             veb-sayt (GitHub Pages, brauzerda ishlaydi)
+sayt/lemmatizator.js   lemmatizatorning JavaScript nusxasi (Python bilan 100% mos)
+sayt/malumot.js        lug'at va korpus (sayt/yasash.py yaratadi)
+sayt/yasash.py         malumot.js ni panel.py va korpus/ dan qayta yaratish skripti
+app.py                 Streamlit (Python) versiyasi
 panel.py               o'zbek tili lemmatizatori (lug'at fayl ichiga joylangan)
 korpus/                IDF va indeks uchun matnlar korpusi (.txt / .docx)
 sinonimlar.txt         sinonimlar lug'ati
