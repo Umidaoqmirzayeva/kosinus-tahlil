@@ -41,7 +41,7 @@ Talab: **Python 3.10+** ([python.org](https://www.python.org/downloads/), o'rnat
 **Istalgan tizimda (terminal orqali):**
 
 ```bash
-git clone https://github.com/<foydalanuvchi>/kosinus-tahlil.git
+git clone https://github.com/Umidaoqmirzayeva/kosinus-tahlil.git
 cd kosinus-tahlil
 pip install -r requirements.txt
 streamlit run app.py
