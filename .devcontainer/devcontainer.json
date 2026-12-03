@@ -1,0 +1,23 @@
+{
+  "name": "Kosinus Tahlil",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["README.md"]
+    },
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  },
+  "updateContentCommand": "pip install --user -r requirements.txt",
+  "postAttachCommand": {
+    "server": "streamlit run app.py --server.headless true --server.enableCORS false --server.enableXsrfProtection false --browser.gatherUsageStats false"
+  },
+  "portsAttributes": {
+    "8501": {
+      "label": "Kosinus Tahlil",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "forwardPorts": [8501]
+}

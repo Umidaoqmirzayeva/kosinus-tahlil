@@ -1,5 +1,11 @@
 # Kosinus Tahlil
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Umidaoqmirzayeva/kosinus-tahlil?quickstart=1)
+
+**Brauzerda ochish:** yuqoridagi «Open in GitHub Codespaces» tugmasini bosing → **Create codespace**.
+Dastur GitHub serverida o'zi o'rnatiladi va 1–3 daqiqadan so'ng yangi oynada ochiladi
+(keyingi safarlar tezroq). Kompyuterga hech narsa o'rnatish shart emas.
+
 O'zbek tilidagi matnlarning **kosinus o'xshashligini** (cosine similarity) 0% dan 100% gacha aniqlovchi veb-tizim.
 Matnlar lemmatizator yordamida lemmaga keltiriladi, korpus asosida TF-IDF vaznlari hisoblanadi va ikki vektor
 orasidagi burchak kosinusi topiladi. Loyiha kompyuter lingvistikasi yo'nalishida bajarilgan.
@@ -34,6 +40,9 @@ kunduzgi va tungi rejim, natijalarni CSV ga yuklab olish.
 
 ## O'rnatish va ishga tushirish
 
+**GitHub Codespaces (eng oson):** README boshidagi tugmani bosing. Agar dastur oynasi o'zi ochilmasa,
+pastdagi **PORTS** yorlig'ida `8501` qatoridagi globus belgisini bosing.
+
 Talab: **Python 3.10+** ([python.org](https://www.python.org/downloads/), o'rnatishda "Add Python to PATH" ni belgilang).
 
 **Windows:** `ISHGA_TUSHIRISH.bat` faylini ikki marta bosing. Birinchi marta kutubxonalar avtomatik o'rnatiladi.
@@ -59,6 +68,7 @@ sinonimlar.txt         sinonimlar lug'ati
 lemma_tuzatish.txt     lemma xatolarini qo'lda tuzatish ro'yxati
 requirements.txt       kerakli kutubxonalar
 .streamlit/config.toml interfeys ranglari
+.devcontainer/         GitHub Codespaces sozlamasi (brauzerda ishga tushirish)
 ISHGA_TUSHIRISH.bat    Windows uchun bir bosishda ishga tushirish
 ```
 
