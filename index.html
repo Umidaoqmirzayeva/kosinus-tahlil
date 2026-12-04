@@ -213,6 +213,10 @@ const STANDART = {
 let H = Object.assign({}, STANDART);
 try { Object.assign(H, JSON.parse(localStorage.getItem(SAQLASH_KALITI) || "{}")); } catch (x) {}
 function saqla() { try { localStorage.setItem(SAQLASH_KALITI, JSON.stringify(H)); } catch (x) {} }
+try {                                           // tungi rejim korpus-tizimi bilan umumiy: kt_tema
+  const t = localStorage.getItem("kt_tema");
+  if (t) H.tungi = t === "tungi";
+} catch (x) {}
 
 const NAMUNA1 = "Talabalar universitetda kompyuter lingvistikasini o'rganadilar. Ustoz ularga ulkan bilim berdi.";
 const NAMUNA2 = "Talaba universitetda kompyuter lingvistikasi fanini o'rganadi. O'qituvchi talabalarga katta ilm berdi.";
@@ -939,7 +943,14 @@ function chiz() {
   FUNKSIYA[sahifa]($("sahifa"));
 }
 function temaQoy() { document.documentElement.dataset.tema = H.tungi ? "tungi" : "kunduzgi"; $("tungi").checked = H.tungi; }
-$("tungi").onchange = ev => { H.tungi = ev.target.checked; saqla(); temaQoy(); if (location.hash === "#gaplar") chiz(); };
+$("tungi").onchange = ev => {
+  H.tungi = ev.target.checked; saqla(); temaQoy();
+  try { localStorage.setItem("kt_tema", H.tungi ? "tungi" : "kunduzgi"); } catch (x) {}
+  if (location.hash === "#gaplar") chiz();
+};
+window.addEventListener("storage", ev => {
+  if (ev.key === "kt_tema") { H.tungi = ev.newValue === "tungi"; temaQoy(); }
+});
 $("burger").onclick = () => document.body.classList.toggle("menyu-ochiq");
 window.addEventListener("hashchange", chiz);
 
