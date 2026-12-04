@@ -8,6 +8,8 @@ Korpus hujjatlari gaplarga ajratilib, matni bilan birga joylanadi.
 
 Ishga tushirish (loyiha papkasida):
     python sayt/yasash.py
+    python sayt/yasash.py --korpus-tizimi ../korpus-tizimi/index.html
+        (gaplar korpus-tizimi ichidagi korpusdan olinadi — gaplar soni ikkala tizimda bir xil bo'ladi)
 """
 
 import base64
@@ -65,14 +67,30 @@ def hujjat_nomi(nomi):
     return n or nomi
 
 
+def korpus_tizimidan(yol):
+    """korpus-tizimi/index.html ichidagi korpus: hujjat nomlari va gaplar (bir xil gaplar soni uchun)."""
+    s = open(yol, encoding="utf-8").read()
+    bosh = s.index('<script type="application/json" id="data">') + len('<script type="application/json" id="data">')
+    d = json.loads(s[bosh:s.index("</script>", bosh)])
+    hujjatlar = [{"n": hujjat_nomi(n), "f": n, "g": []} for n in d["hujjatlar"]]
+    for h, matn in d["gaplar"]:
+        hujjatlar[h]["g"].append(lotinga(matn))
+    return hujjatlar
+
+
 def main():
     lug = P.lugat_yuklash(None)
     P.LUG = lug
     sozlar = lug.sozlar
+    shakllar = set()
 
     # 1. Korpus: gaplarga ajratish
-    fayllar = sorted(glob.glob(os.path.join(KORPUS, "**", "*.txt"), recursive=True))
-    hujjatlar, shakllar = [], set()
+    if "--korpus-tizimi" in sys.argv:
+        hujjatlar = korpus_tizimidan(sys.argv[sys.argv.index("--korpus-tizimi") + 1])
+        fayllar = []
+    else:
+        fayllar = sorted(glob.glob(os.path.join(KORPUS, "**", "*.txt"), recursive=True))
+        hujjatlar = []
     for yol in fayllar:
         with open(yol, "rb") as f:
             matn = P.fayldan_matn(os.path.basename(yol), base64.b64encode(f.read()).decode())
@@ -126,7 +144,7 @@ def main():
         f.write(";\n")
     gap_soni = sum(len(h["g"]) for h in hujjatlar)
     print(f"Tayyor: {CHIQISH}")
-    print(f"  hujjatlar: {len(hujjatlar)}, gaplar: {gap_soni}, korpus shakllari: {len(shakllar)}, "
+    print(f"  hujjatlar: {len(hujjatlar)}, gaplar: {gap_soni}, "
           f"hajm: {os.path.getsize(CHIQISH) / 1e6:.1f} MB")
 
 

@@ -171,7 +171,6 @@ details.ochiladi > div{padding:0 16px 16px}
   <a class="sb-logo" id="sb-logo" href="https://umidaoqmirzayeva.github.io/korpus-tizimi/">Korpus<b>Tahlil</b></a>
   <div class="sb-sarlavha">KORPUS TAHLIL</div>
   <nav class="menyu" id="korpus-menyu"></nav>
-  <div class="sb-sarlavha">KOSINUS O'XSHASHLIK</div>
   <nav class="menyu" id="menyu"></nav>
   <details>
     <summary><svg class="i" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Sozlamalar</summary>
@@ -225,9 +224,13 @@ const RANG = { kok: "#3c8dbc", moviy: "#00c0ef", yashil: "#00a65a", sariq: "#f39
 /* =====================================================================
    2. MATNNI QAYTA ISHLASH: normallashtirish, kirill -> lotin, tokenlash
    ===================================================================== */
-const norm = s => s.replace(/[‘’ʻʼ`´]/g, "'").toLowerCase();
-const SOZ_RE = /[A-Za-zÀ-ÿʻʼ‘’'`0-9]+(?:-[A-Za-zÀ-ÿʻʼ‘’'`0-9]+)*/g;
-const HARF = /[A-Za-zÀ-ÿʻʼ]/;
+// Yangi o'zbek alifbosi (2026: Ö, Ğ, Ş, Ç) va avvalgi loyihalardagi harflar (Ŏ, Ḡ, Ǵ, Ñ) joriy yozuvga o'giriladi
+const ALIFBO_XARITA = { "Ş": "Sh", "ş": "sh", "Ç": "Ch", "ç": "ch", "Ö": "O'", "ö": "o'", "Ğ": "G'", "ğ": "g'",
+  "Ŏ": "O'", "ŏ": "o'", "Ō": "O'", "ō": "o'", "Ḡ": "G'", "ḡ": "g'", "Ǵ": "G'", "ǵ": "g'", "Ñ": "Ng", "ñ": "ng" };
+const YANGI_ALIFBO = s => String(s).normalize("NFC").replace(/[ŞşÇçÖöĞğŎŏŌōḠḡǴǵÑñ]/g, c => ALIFBO_XARITA[c]);
+const norm = s => YANGI_ALIFBO(s).replace(/[‘’ʻʼ`´]/g, "'").toLowerCase();
+const SOZ_RE = /[A-Za-zÀ-ÿĀ-ſǴǵḠḡʻʼ‘’'`0-9]+(?:-[A-Za-zÀ-ÿĀ-ſǴǵḠḡʻʼ‘’'`0-9]+)*/g;
+const HARF = /[A-Za-zÀ-ÿĀ-ſǴǵḠḡʻʼ]/;
 const KIRILL = { "а":"a","б":"b","в":"v","г":"g","д":"d","ё":"yo","ж":"j","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m",
   "н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","х":"x","ц":"ts","ч":"ch","ш":"sh","щ":"sh","ъ":"'",
   "ь":"","ы":"i","э":"e","ю":"yu","я":"ya","ў":"o'","қ":"q","ғ":"g'","ҳ":"h" };
@@ -588,6 +591,8 @@ async function fayldanMatn(fayl) {
    7. SAHIFALAR
    ===================================================================== */
 const SAHIFALAR = {
+  lemmatizator: ["kitob", "Lemmatizator", "matnni lemmaga keltirish, qo'shimchalar va turkumlar", "TAHLIL VOSITALARI"],
+  statistika:   ["grafik", "Statistika", "korpusning miqdoriy va leksik ko'rsatkichlari", "TAHLIL VOSITALARI"],
   bosh:     ["foiz", "Umumiy ko'rinish", "kosinus o'xshashlik: umumiy ma'lumot va tezkor solishtirish"],
   ikki:     ["ikki", "Ikki matn", "ikki matnning kosinus o'xshashligi"],
   plagiat:  ["plagiat", "Antiplagiat", "matnni ko'plab fayllar bilan solishtirish"],
@@ -617,7 +622,7 @@ function sahifaBosh(el) {
      <input type="text" id="tez2" value="${e(H.tez2)}" placeholder="2-gap">
      <div class="tugmalar" style="margin-top:10px"><button class="btn asosiy-t" id="tez-btn">Solishtirish</button></div><div id="tez-natija"></div></div>
    <div class="karta binafsha">${boxS("Tizim qanday ishlaydi", "grafik")}${[
-     "Matn tozalanadi: kichik harf, tutuq belgilari, kirill → lotin.",
+     "Matn tozalanadi: kichik harf, tutuq belgilari; kirill va yangi alifbo (Ö, Ğ, Ş, Ç) → joriy lotin.",
      "Har bir so'z lemmatizator orqali lemmaga keltiriladi (kitoblarni → kitob).",
      "Sinonimlar bitta lemmaga tenglashtiriladi, lemma xatolari tuzatiladi.",
      "Har bir matn TF-IDF vektoriga aylantiriladi: TF = n / jami, IDF = ln(N / DF).",
@@ -906,7 +911,240 @@ function sahifaTuzatish(el) {
   $("tz-sinov").oninput = chiz;
   chiz();
 }
-const FUNKSIYA = { bosh: sahifaBosh, ikki: sahifaIkki, plagiat: sahifaPlagiat, gaplar: sahifaGaplar, indeks: sahifaIndeks, sinonim: sahifaSinonim, tuzatish: sahifaTuzatish };
+/* =====================================================================
+   ALIFBO O'GIRUVCHILARI: joriy lotin ↔ yangi alifbo (2026) → kirill
+   ===================================================================== */
+function yangiAlifboga(m) {                       // joriy lotin -> yangi alifbo (O‘→Ö, G‘→Ğ, Sh→Ş, Ch→Ç)
+  return YANGI_ALIFBO(m)
+    .replace(/([OoGg])[‘’ʻʼ'`´]/g, (x, c) => ({ O: "Ö", o: "ö", G: "Ğ", g: "ğ" })[c])
+    .replace(/S[Hh]/g, "Ş").replace(/sh/g, "ş").replace(/C[Hh]/g, "Ç").replace(/ch/g, "ç");
+}
+const KIR = { a: "а", b: "б", d: "д", f: "ф", g: "г", h: "ҳ", i: "и", j: "ж", k: "к", l: "л", m: "м", n: "н", o: "о", p: "п",
+  q: "қ", r: "р", s: "с", t: "т", u: "у", v: "в", x: "х", y: "й", z: "з", c: "ц", w: "в" };
+function kirillga(m) {                            // lotin (joriy yoki yangi) -> kirill (taxminiy, avtomatik)
+  const s = YANGI_ALIFBO(m).replace(/[‘’ʻʼ`´]/g, "'");
+  let r = "";
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i], k = c.toLowerCase(), katta = c !== k, n = (s[i + 1] || "").toLowerCase();
+    const oldingi = i > 0 ? s[i - 1].toLowerCase() : " ";
+    let x = null, qadam = 1;
+    if ((k === "o" || k === "g") && n === "'") { x = k === "o" ? "ў" : "ғ"; qadam = 2; }
+    else if (k === "s" && n === "h") { x = "ш"; qadam = 2; }
+    else if (k === "c" && n === "h") { x = "ч"; qadam = 2; }
+    else if (k === "y" && "ouae".includes(n) && n) { x = { o: "ё", u: "ю", a: "я", e: "е" }[n]; qadam = 2; }
+    else if (k === "e") x = (!/\p{L}/u.test(oldingi) || "aeiouўё".includes(oldingi)) ? "э" : "е";
+    else if (c === "'" && /\p{L}/u.test(oldingi) && /\p{L}/u.test(s[i + 1] || "")) x = "ъ";
+    else if (k in KIR) x = KIR[k];
+    if (x === null) { r += c; continue; }
+    if (katta) x = (qadam === 2 && (s[i + 1] || "") !== (s[i + 1] || "").toLowerCase()) ? x.toUpperCase() : x[0].toUpperCase() + x.slice(1);
+    r += x; i += qadam - 1;
+  }
+  return r;
+}
+
+/* =====================================================================
+   LEMMATIZATOR BO'LIMI
+   ===================================================================== */
+const LEM_NAMUNA = "O‘zbekiston Respublikasi Prezidenti yoshlar bilan uchrashuvda kitoblarimizni o‘qishga chaqirdi. " +
+  "Talabalar universitetlarda kompyuter lingvistikasini o‘rganmoqdalar. Bolalarimizning kelajagi bugungi ta’limga bog‘liq.";
+const TURKUM_RANG = { "ot": "var(--accent)", "fe'l": "var(--green)", "taxminiy": "var(--yellow)", "istisno": "var(--purple)", "o'zgarmagan": "var(--muted)" };
+const turkumChip = t => `<span class="chip" style="background:${TURKUM_RANG[t] || "var(--muted)"}">${e(t)}</span>`;
+function sahifaLemmatizator(el) {
+  H.lemMatn ??= LEM_NAMUNA; H.lemAlifbo ??= "joriy";
+  el.innerHTML = `<div class="karta kok">${boxS("Matnni lemmatizatsiya qilish", "kitob")}
+    <div class="tk" style="margin-bottom:8px">Har bir so'z o'zbek tili lemmatizatori orqali lemmaga (lug'aviy shaklga) keltiriladi:
+      qo'shimchalari ajratiladi va so'z turkumi aniqlanadi. Matn joriy lotin, <b>yangi alifbo</b> (Ö, Ğ, Ş, Ç) yoki kirill yozuvida bo'lishi mumkin.</div>
+    <textarea id="lem-matn" rows="6">${e(H.lemMatn)}</textarea>
+    <div class="fayl"><span>Fayldan yuklash:</span><input type="file" id="lem-fayl" accept=".txt,.docx,.xlsx"></div>
+    <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:12px">
+      <button class="btn asosiy-t" id="lem-btn">Lemmatizatsiya qilish</button>
+      <button class="btn" id="lem-namuna">Namuna matn</button><button class="btn" id="lem-toz">Tozalash</button>
+      <span class="tk" style="margin-left:auto">Natija yozuvi:</span>
+      <span class="radio-q">${[["joriy", "Joriy lotin"], ["yangi", "Yangi alifbo"], ["kirill", "Kirill"]].map(([v, n]) =>
+        `<label><input type="radio" name="lem-alifbo" value="${v}" ${H.lemAlifbo === v ? "checked" : ""}>${n}</label>`).join("")}</span>
+    </div></div><div id="lem-natija"></div>`;
+  $("lem-matn").oninput = ev => { H.lemMatn = ev.target.value; saqla(); };
+  $("lem-fayl").onchange = async ev => { const f = ev.target.files[0]; if (!f) return; H.lemMatn = await fayldanMatn(f); $("lem-matn").value = H.lemMatn; saqla(); lemNatija(); };
+  $("lem-btn").onclick = lemNatija;
+  $("lem-namuna").onclick = () => { H.lemMatn = LEM_NAMUNA; saqla(); sahifaLemmatizator(el); };
+  $("lem-toz").onclick = () => { H.lemMatn = ""; saqla(); sahifaLemmatizator(el); };
+  el.querySelectorAll("input[name=lem-alifbo]").forEach(r => r.onchange = () => { H.lemAlifbo = r.value; saqla(); lemNatija(); });
+  if (H.lemMatn.trim()) lemNatija();
+}
+function lemNatija() {
+  const out = $("lem-natija"), asl = H.lemMatn;
+  if (!asl.trim()) { out.innerHTML = eslatma("Matn kiriting."); return; }
+  const [m] = tayyorla(asl), s = sozlama(), t = tahlil(m, s);
+  const yoz = H.lemAlifbo === "yangi" ? yangiAlifboga : H.lemAlifbo === "kirill" ? kirillga : (x => x);
+  const lemSoni = new Map(), shakllar = new Map();
+  for (const b of t.sozlar) {
+    lemSoni.set(b.lemma, (lemSoni.get(b.lemma) || 0) + 1);
+    (shakllar.get(b.lemma) || shakllar.set(b.lemma, new Set()).get(b.lemma)).add(b.w);
+  }
+  const tuzatilgan = t.sozlar.filter(b => b.tuzatish).length, taxminiy = t.sozlar.filter(b => b.turkum === "taxminiy").length;
+  const lemmaMatn = t.bolaklar.map(b => b.lemma ? b.lemma : b.t).join("");
+  const jadvalQ = t.sozlar.map((b, i) => ({ "№": i + 1, "so'z": yoz(b.t), "lemma": yoz(b.lemma), "qo'shimchalar": b.qism.length ? b.qism.map(yoz).join(" + ") : "—",
+    "turkum": turkumChip(b.turkum), "izoh": b.tuzatish ? `tuzatildi: ${yoz(b.asl)} → ${yoz(b.lemma)} (${b.tuzatish})` : "" }));
+  const chastota = [...lemSoni].sort((a, b) => b[1] - a[1]).map(([l, n], i) => ({ "№": i + 1, "lemma": yoz(l), "soni": n,
+    "shakllari": [...shakllar.get(l)].map(yoz).join(", ") }));
+  out.innerHTML = iboxlar([
+    ["hujjat", "moviy", "So'zlar (tokenlar)", son(t.sozlar.length), ""],
+    ["hash", "yashil", "Turli so'z shakllari", son(new Set(t.sozlar.map(b => b.w)).size), ""],
+    ["baza", "sariq", "Turli lemmalar", son(lemSoni.size), `lemma / shakl: ${(lemSoni.size / Math.max(1, new Set(t.sozlar.map(b => b.w)).size)).toFixed(2)}`],
+    ["kalit", "qizil", "Tuzatilgan / taxminiy", `${tuzatilgan} / ${taxminiy}`, "lemma tuzatish · lug'atda yo'q so'zlar"],
+  ]) + `<div class="karta yashil">${boxS("Natija", "hash")}` +
+    yorliqlar("lem", ["So'zlar jadvali", "Lemmalangan matn", "Lemmalar chastotasi", "Alifbolar"], [
+      jadval(jadvalQ, { sonli: ["№"], lem: ["lemma"], html: ["turkum"], bal: 480, cheklov: 2000 }),
+      `<div class="out" style="max-height:420px">${e(yoz(lemmaMatn)).replace(/\n/g, "<br>")}</div>
+       <div class="tugmalar" style="margin-top:10px"><button class="btn kichik" id="lem-nusxa">Nusxa olish</button>
+       <button class="btn kichik" id="lem-txt">.txt yuklab olish</button></div>`,
+      jadval(chastota, { sonli: ["№", "soni"], lem: ["lemma"], chiziq: "soni", bal: 480 }),
+      `<div class="qator" style="grid-template-columns:1fr 1fr 1fr">${[["Joriy lotin", YANGI_ALIFBO(m).replace(/([OoGg])'/g, "$1‘")], ["Yangi alifbo (2026)", yangiAlifboga(m)], ["Kirill (taxminiy)", kirillga(m)]].map(([n, x]) =>
+        `<div><div class="yorliq" style="margin-top:0">${n}</div><div class="out" style="max-height:360px">${e(x).replace(/\n/g, "<br>")}</div></div>`).join("")}</div>
+       <div class="tk" style="margin-top:8px">Yangi alifbo: O‘→Ö, G‘→Ğ, Sh→Ş, Ch→Ç. Kirillga o'girish avtomatik va taxminiy (masalan, «ts» va «e» harflarida xatolar bo'lishi mumkin).</div>`,
+    ]) + `<div class="tugmalar" style="margin-top:12px"><button class="btn" id="lem-csv">Jadvalni CSV ga yuklab olish</button></div></div>`;
+  yorliqlarniUla(out);
+  $("lem-nusxa").onclick = () => navigator.clipboard?.writeText(yoz(lemmaMatn));
+  $("lem-txt").onclick = () => matnYukla("lemmalangan_matn.txt", yoz(lemmaMatn));
+  $("lem-csv").onclick = () => csvYukla("lemmatizatsiya.csv", jadvalQ.map(r => Object.assign({}, r, { turkum: r.turkum.replace(/<[^>]+>/g, "") })));
+}
+
+/* =====================================================================
+   STATISTIKA BO'LIMI
+   ===================================================================== */
+// Korpus tizimidagi bilan bir xil tokenlash (raqamlar ham token): gaplar, tokenlar, so'z shakllari soni mos keladi
+const SOZ_K = /[\p{L}\p{N}\p{M}_']+/gu;
+function kTokenlar(m) {
+  const r = [];
+  for (const x of m.replace(/[‘’ʻʼ`´]/g, "'").matchAll(SOZ_K)) {
+    const w = x[0].replace(/^'+|'+$/g, "");
+    if (w) r.push(YANGI_ALIFBO(w.toLowerCase()));
+  }
+  return r;
+}
+let STAT_TOK = null;
+function statTokenlar() {                        // har bir gap uchun tokenlar (bir marta)
+  if (STAT_TOK) return STAT_TOK;
+  STAT_TOK = GAP.map(g => kTokenlar(g.t));
+  return STAT_TOK;
+}
+const YORDAMCHI = new Set("va bilan uchun bu u ham esa bir shu o'sha edi ekan emas deb yoki lekin ammo biroq agar chunki kabi juda eng har hech men sen biz siz ular bor yo'q da ki mi ham-da hamda yana endi hali faqat keyin oldin orqali bo'yicha haqida tomonidan kerak mumkin bo'l qil et ol".split(" "));
+const STATISTIKA_KESH = new Map();
+function statistika(h) {                          // h: hujjat raqami yoki -1 (butun korpus)
+  const k = h + "|" + H.avto + "|" + H.tuzatishMatn.length;
+  if (STATISTIKA_KESH.has(k)) return STATISTIKA_KESH.get(k);
+  const T = statTokenlar(), shakl = new Map(), lemma = new Map(), turkum = new Map(), gapUz = [], sozUz = new Map();
+  let tokenlar = 0, raqamli = 0, gaplar = 0, harfUzSum = 0, harfli = 0;
+  GAP.forEach((g, i) => {
+    if (h >= 0 && g.h !== h) return;
+    gaplar++;
+    const t = T[i]; gapUz.push(t.length); tokenlar += t.length;
+    for (const w of t) {
+      shakl.set(w, (shakl.get(w) || 0) + 1);
+      if (/\d/.test(w)) { raqamli++; continue; }
+      if (!HARF.test(w)) continue;
+      const r = lemmaOl(w, H.avto, H.tuzatishMatn);
+      lemma.set(r.lemma, (lemma.get(r.lemma) || 0) + 1);
+      turkum.set(r.turkum, (turkum.get(r.turkum) || 0) + 1);
+      const u = [...w.replace(/'/g, "")].length; harfUzSum += u; harfli++;
+      sozUz.set(Math.min(u, 20), (sozUz.get(Math.min(u, 20)) || 0) + 1);
+    }
+  });
+  const fq = [...shakl.values()].sort((a, b) => b - a);
+  const hapax = fq.filter(x => x === 1).length, dis = fq.filter(x => x === 2).length;
+  gapUz.sort((a, b) => a - b);
+  const r = { gaplar, tokenlar, raqamli, harfli, shakl, lemma, turkum, fq, hapax, dis, gapUz, sozUz,
+    ttr: shakl.size / Math.max(1, tokenlar), orta: tokenlar / Math.max(1, gaplar), median: gapUz[gapUz.length >> 1] || 0,
+    sozOrta: harfUzSum / Math.max(1, harfli) };
+  STATISTIKA_KESH.set(k, r);
+  return r;
+}
+// --- oddiy SVG grafiklar (mavzu ranglariga moslashadi) ---
+function ustunGrafik(qiymatlar, { kenglik = 640, balandlik = 220, yorliq = x => x, rang = "var(--accent)", xNom = "", yNom = "" } = {}) {
+  const n = qiymatlar.length, max = Math.max(1, ...qiymatlar.map(q => q[1])), ch = 42, pt = 10, pb = 30, w = (kenglik - ch - 8) / n;
+  let s = `<svg viewBox="0 0 ${kenglik} ${balandlik}" style="width:100%;height:auto;font-size:11px">`;
+  for (let i = 0; i <= 4; i++) {
+    const y = pt + (balandlik - pt - pb) * (1 - i / 4);
+    s += `<line x1="${ch}" x2="${kenglik - 4}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${ch - 6}" y="${y + 4}" text-anchor="end" fill="var(--muted)">${son(Math.round(max * i / 4))}</text>`;
+  }
+  qiymatlar.forEach(([x, v], i) => {
+    const h = (balandlik - pt - pb) * v / max, X = ch + i * w + 1, Y = balandlik - pb - h;
+    s += `<rect x="${X}" y="${Y}" width="${Math.max(1, w - 2)}" height="${h}" fill="${rang}" rx="1"><title>${e(yorliq(x))}: ${son(v)}</title></rect>`;
+    if (n <= 25 || i % Math.ceil(n / 20) === 0) s += `<text x="${X + w / 2}" y="${balandlik - pb + 14}" text-anchor="middle" fill="var(--muted)">${e(yorliq(x))}</text>`;
+  });
+  if (xNom) s += `<text x="${kenglik / 2}" y="${balandlik - 2}" text-anchor="middle" fill="var(--muted)">${e(xNom)}</text>`;
+  return s + `</svg>${yNom ? `<div class="tk">${e(yNom)}</div>` : ""}`;
+}
+function zipfGrafik(fq, { kenglik = 640, balandlik = 260 } = {}) {
+  const ch = 46, pt = 10, pb = 34, lx = Math.log10(fq.length), ly = Math.log10(fq[0] || 1);
+  const X = r => ch + (kenglik - ch - 10) * Math.log10(r) / Math.max(lx, 1e-9), Y = f => pt + (balandlik - pt - pb) * (1 - Math.log10(f) / Math.max(ly, 1e-9));
+  let s = `<svg viewBox="0 0 ${kenglik} ${balandlik}" style="width:100%;height:auto;font-size:11px">`;
+  for (let d = 0; d <= Math.ceil(ly); d++) { const y = Y(10 ** d); if (y < pt - 1) continue; s += `<line x1="${ch}" x2="${kenglik - 6}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${ch - 6}" y="${y + 4}" text-anchor="end" fill="var(--muted)">${son(10 ** d)}</text>`; }
+  for (let d = 0; d <= Math.ceil(lx); d++) { const x = X(10 ** d); if (x > kenglik) continue; s += `<line x1="${x}" x2="${x}" y1="${pt}" y2="${balandlik - pb}" stroke="var(--line)"/><text x="${x}" y="${balandlik - pb + 14}" text-anchor="middle" fill="var(--muted)">${son(10 ** d)}</text>`; }
+  let p = ""; const qadam = Math.max(1, Math.floor(fq.length / 600));
+  for (let i = 0; i < fq.length; i += (i < 100 ? 1 : qadam)) p += `${X(i + 1).toFixed(1)},${Y(fq[i]).toFixed(1)} `;
+  s += `<polyline points="${p}" fill="none" stroke="var(--accent)" stroke-width="2"/>`;
+  const C = fq[0];                                  // nazariy Zipf: f = C / r
+  s += `<line x1="${X(1)}" y1="${Y(C)}" x2="${X(fq.length)}" y2="${Y(Math.max(C / fq.length, 1))}" stroke="var(--red)" stroke-dasharray="5 4" stroke-width="1.5"/>`;
+  s += `<text x="${kenglik / 2}" y="${balandlik - 4}" text-anchor="middle" fill="var(--muted)">o'rin (rang), logarifmik shkala</text>`;
+  return s + `</svg><div class="tk"><span style="color:var(--accent)">━</span> korpusdagi chastota &nbsp; <span style="color:var(--red)">╍</span> Zipf qonuni: chastota ≈ C / o'rin</div>`;
+}
+function sahifaStatistika(el) {
+  H.statH ??= -1; H.statYordamchi ??= false;
+  el.innerHTML = `<div class="karta kok" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <b>Qamrov:</b><select id="st-h" style="max-width:420px;padding:7px 10px;border:1px solid var(--line);border-radius:3px;background:var(--input)">
+        <option value="-1">Butun korpus (${N} hujjat)</option>${HUJ.map((h, i) => `<option value="${i}" ${H.statH === i ? "selected" : ""}>${e(h.nomi)}</option>`).join("")}</select>
+      <span class="tk">Hisoblash korpus bo'yicha brauzerda bajariladi.</span></div><div id="st-natija"><div class="bosh">Hisoblanmoqda…</div></div>`;
+  $("st-h").value = H.statH;
+  $("st-h").onchange = ev => { H.statH = +ev.target.value; saqla(); stChiz(); };
+  setTimeout(stChiz, 30);
+}
+function stChiz() {
+  const S = statistika(H.statH), out = $("st-natija");
+  const foiz = (a, b) => (a / Math.max(1, b) * 100).toFixed(1) + "%";
+  const turk = [...S.turkum].sort((a, b) => b[1] - a[1]), turkJami = turk.reduce((a, x) => a + x[1], 0);
+  const top = [...S.lemma].filter(([l]) => !H.statYordamchi || !YORDAMCHI.has(l)).sort((a, b) => b[1] - a[1]).slice(0, 50);
+  const gapHist = new Map(); for (const u of S.gapUz) { const b = Math.min(u, 50); gapHist.set(b, (gapHist.get(b) || 0) + 1); }
+  out.innerHTML = iboxlar([
+    ["hujjat", "moviy", "Gaplar", son(S.gaplar), H.statH < 0 ? `${N} hujjatda` : HUJ[H.statH].nomi],
+    ["hash", "yashil", "Tokenlar", son(S.tokenlar), `raqamli: ${son(S.raqamli)}`],
+    ["panjara", "sariq", "So'z shakllari", son(S.shakl.size), `TTR: ${S.ttr.toFixed(4)}`],
+    ["baza", "qizil", "Lemmalar", son(S.lemma.size), `lemma / shakl: ${(S.lemma.size / Math.max(1, S.shakl.size)).toFixed(2)}`],
+  ]) + `<div class="qator">
+    <div class="karta kok">${boxS("Leksik ko'rsatkichlar", "grafik")}${jadval([
+      { "ko'rsatkich": "Type-token nisbati (TTR) — turli shakllar / tokenlar", "qiymat": S.ttr.toFixed(4) },
+      { "ko'rsatkich": "Hapax legomena — faqat 1 marta uchragan shakllar", "qiymat": `${son(S.hapax)} (${foiz(S.hapax, S.shakl.size)})` },
+      { "ko'rsatkich": "Dis legomena — 2 marta uchragan shakllar", "qiymat": `${son(S.dis)} (${foiz(S.dis, S.shakl.size)})` },
+      { "ko'rsatkich": "Gapning o'rtacha uzunligi (token)", "qiymat": S.orta.toFixed(2) },
+      { "ko'rsatkich": "Gap uzunligi medianasi (token)", "qiymat": S.median },
+      { "ko'rsatkich": "So'zning o'rtacha uzunligi (harf)", "qiymat": S.sozOrta.toFixed(2) },
+      { "ko'rsatkich": "Eng ko'p uchragan shakl", "qiymat": (() => { let m = ["", 0]; for (const x of S.shakl) if (x[1] > m[1]) m = x; return `${m[0]} (${son(m[1])})`; })() },
+      { "ko'rsatkich": "Raqamli tokenlar ulushi", "qiymat": foiz(S.raqamli, S.tokenlar) },
+    ], { sonli: ["qiymat"], bal: 420 })}</div>
+    <div class="karta yashil">${boxS("So'z turkumlari (lemmatizator bo'yicha)", "hash")}${jadval(turk.map(([t, n]) => ({ "turkum": turkumChip(t), "tokenlar": n, "ulush": foiz(n, turkJami) })),
+      { sonli: ["tokenlar", "ulush"], html: ["turkum"], chiziq: "tokenlar", bal: 420 })}
+      <div class="tk" style="margin-top:8px">«taxminiy» — lemmatizator lug'atida yo'q, qo'shimchalar qoidalar bo'yicha ajratilgan so'zlar; «o'zgarmagan» — yordamchi va o'zgarmas so'zlar.</div></div></div>
+  <div class="qator">
+    <div class="karta binafsha">${boxS("Zipf qonuni: chastota va o'rin", "grafik")}${zipfGrafik(S.fq)}</div>
+    <div class="karta sariq">${boxS("Gap uzunligi taqsimoti", "grafik")}${ustunGrafik([...Array(50)].map((_, i) => [i + 1, gapHist.get(i + 1) || 0]),
+      { yorliq: x => x === 50 ? "50+" : x, xNom: "gapdagi tokenlar soni", rang: "var(--yellow)" })}</div></div>
+  <div class="qator">
+    <div class="karta kok">${boxS("Eng ko'p uchragan lemmalar", "baza")}
+      <label class="tk" style="display:flex;gap:6px;align-items:center;margin-bottom:8px"><input type="checkbox" id="st-yord" ${H.statYordamchi ? "checked" : ""}> yordamchi so'zlarsiz (va, bilan, bu…)</label>
+      ${jadval(top.map(([l, n], i) => ({ "№": i + 1, "lemma": l, "soni": n, "ulush": foiz(n, S.harfli) })), { sonli: ["№", "soni", "ulush"], lem: ["lemma"], chiziq: "soni", bal: 460 })}</div>
+    <div class="karta yashil">${boxS("So'z uzunligi taqsimoti", "grafik")}${ustunGrafik([...Array(20)].map((_, i) => [i + 1, S.sozUz.get(i + 1) || 0]),
+      { yorliq: x => x === 20 ? "20+" : x, xNom: "so'zdagi harflar soni", rang: "var(--green)" })}</div></div>` +
+  (H.statH < 0 ? `<div class="karta binafsha">${boxS("Hujjatlar bo'yicha", "papka")}${jadval(HUJ.map((h, i) => {
+      const s = statistika(i); return { "№": i + 1, "hujjat": h.nomi, "gaplar": s.gaplar, "tokenlar": s.tokenlar, "shakllar": s.shakl.size, "TTR": +s.ttr.toFixed(3), "o'rt. gap": +s.orta.toFixed(1) };
+    }), { sonli: ["№", "gaplar", "tokenlar", "shakllar", "TTR", "o'rt. gap"], lem: ["hujjat"], chiziq: "tokenlar", bal: 520 })}
+    <div class="tugmalar" style="margin-top:12px"><button class="btn" id="st-csv">Hujjatlar statistikasini CSV ga yuklab olish</button></div></div>` : "");
+  $("st-yord").onchange = ev => { H.statYordamchi = ev.target.checked; saqla(); stChiz(); };
+  if ($("st-csv")) $("st-csv").onclick = () => csvYukla("korpus_statistikasi.csv", HUJ.map((h, i) => {
+    const s = statistika(i); return { "hujjat": h.nomi, "gaplar": s.gaplar, "tokenlar": s.tokenlar, "shakllar": s.shakl.size, "lemmalar": s.lemma.size, "TTR": s.ttr.toFixed(4), "hapax": s.hapax };
+  }));
+}
+
+const FUNKSIYA = { lemmatizator: sahifaLemmatizator, statistika: sahifaStatistika, bosh: sahifaBosh, ikki: sahifaIkki, plagiat: sahifaPlagiat, gaplar: sahifaGaplar, indeks: sahifaIndeks, sinonim: sahifaSinonim, tuzatish: sahifaTuzatish };
 
 /* =====================================================================
    8. MENYU, SOZLAMALAR, TUNGI REJIM VA YO'NALTIRISH
@@ -932,13 +1170,16 @@ function sozlamalarniChiz() {
 function chiz() {
   const kalit = (location.hash.slice(1) || "bosh");
   const sahifa = SAHIFALAR[kalit] ? kalit : "bosh", [, nomi, izoh] = SAHIFALAR[sahifa];
-  $("menyu").innerHTML = Object.entries(SAHIFALAR).map(([k, [i, n]]) => `<a href="#${k}" class="${k === sahifa ? "on" : ""}">${ik(i)}${n}</a>`).join("");
+  let guruh = "";
+  $("menyu").innerHTML = Object.entries(SAHIFALAR).map(([k, [i, n, , g = "KOSINUS O'XSHASHLIK"]]) =>
+    (g !== guruh ? `<div class="sb-sarlavha">${guruh = g}</div>` : "") + `<a href="#${k}" class="${k === sahifa ? "on" : ""}">${ik(i)}${n}</a>`).join("");
   $("sb-logo").href = KORPUS_URL;
   $("korpus-menyu").innerHTML = KORPUS_MENYU.map(([i, n, h]) => `<a href="${KORPUS_URL}#${h}">${ik(i)}${n}</a>`).join("");
   $("yol").innerHTML = `${ik("uy")} <a href="${KORPUS_URL}" style="color:inherit;text-decoration:none">Bosh sahifa</a> <span class="s">/</span> ` +
-    `<a href="#bosh" style="color:inherit;text-decoration:none">Kosinus o'xshashlik</a>` + (sahifa !== "bosh" ? ` <span class="s">/</span> <span class="s">${nomi}</span>` : "");
+    (SAHIFALAR[sahifa][3] ? `<span class="s">${nomi}</span>` :
+    `<a href="#bosh" style="color:inherit;text-decoration:none">Kosinus o'xshashlik</a>` + (sahifa !== "bosh" ? ` <span class="s">/</span> <span class="s">${nomi}</span>` : ""));
   $("sarlavha").innerHTML = `${nomi}<small>${izoh}</small>`;
-  document.title = nomi + " — Kosinus o'xshashlik";
+  document.title = nomi + " — Korpus Tahlil";
   document.body.classList.remove("menyu-ochiq");
   FUNKSIYA[sahifa]($("sahifa"));
 }

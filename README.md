@@ -15,6 +15,8 @@ orasidagi burchak kosinusi topiladi. Loyiha kompyuter lingvistikasi yo'nalishida
 
 | Bo'lim | Vazifasi |
 |---|---|
+| **Lemmatizator** | Matnni lemmaga keltirish: qo'shimchalar, turkumlar, lemmalangan matn; joriy lotin / yangi alifbo / kirill |
+| **Statistika** | TTR, hapax legomena, Zipf qonuni, gap va so'z uzunligi taqsimoti, turkumlar, hujjatlar jadvali |
 | **Bosh sahifa** | Korpus statistikasi va tezkor solishtirish |
 | **Ikki matn** | Ikki matnni solishtirish: foiz, shkala, TF-IDF vektorlari, morfologik tahlil, har bir so'zning o'xshashlikka hissasi |
 | **Antiplagiat** | Bitta matnni ko'plab fayllar (.txt, .docx, .xlsx) bilan solishtirish va reyting |
@@ -23,7 +25,7 @@ orasidagi burchak kosinusi topiladi. Loyiha kompyuter lingvistikasi yo'nalishida
 | **Sinonimlar** | Sinonimlar lug'atini tahrirlash (`sinonimlar.txt`) |
 | **Lemma tuzatish** | Lemmatizator xatolarini avtomatik va qo'lda tuzatish (`lemma_tuzatish.txt`) |
 
-Qo'shimcha: kirill yozuvini lotinga avtomatik o'girish, unigramma / bigramma rejimi, TF yoki TF-IDF vazni,
+Qo'shimcha: yangi o'zbek alifbosi (Ö, Ğ, Ş, Ç) bilan yozilgan matnlarni tanish, kirill yozuvini lotinga avtomatik o'girish, unigramma / bigramma rejimi, TF yoki TF-IDF vazni,
 kunduzgi va tungi rejim, natijalarni CSV ga yuklab olish.
 
 ## Usul

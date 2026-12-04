@@ -124,7 +124,9 @@ function Lemmatizator(D) {
     }
     return natija;
   }
-  const normal = s => s.replace(/[‘’ʻʼ`´]/g, "'").toLowerCase();
+  const YANGI = { "Ş": "Sh", "ş": "sh", "Ç": "Ch", "ç": "ch", "Ö": "O'", "ö": "o'", "Ğ": "G'", "ğ": "g'",
+    "Ŏ": "O'", "ŏ": "o'", "Ḡ": "G'", "ḡ": "g'", "Ñ": "Ng", "ñ": "ng" };      // yangi alifbo -> joriy
+  const normal = s => s.normalize("NFC").replace(/[ŞşÇçÖöĞğŎŏḠḡÑñ]/g, c => YANGI[c]).replace(/[‘’ʻʼ`´]/g, "'").toLowerCase();
 
   function lemma(soz) {                      // -> [lemma, [qo'shimchalar], turkum]
     const s = normal(soz);
