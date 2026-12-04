@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kosinus Tahlil — matnlarning kosinus o'xshashligi</title>
+<title>Kosinus o'xshashlik — Korpus Tahlil</title>
 <meta name="description" content="O'zbek tilidagi matnlarning kosinus o'xshashligini lemmatizatsiya va TF-IDF asosida 0% dan 100% gacha aniqlash tizimi">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
 <style>
@@ -164,12 +164,14 @@ details.ochiladi > div{padding:0 16px 16px}
 </style>
 </head>
 <body>
-<div id="yuklash"><div class="q"><b>Kosinus Tahlil</b><span id="yuklash-matn" class="tk">Korpus yuklanmoqda...</span>
+<div id="yuklash"><div class="q"><b>Kosinus o'xshashlik</b><span id="yuklash-matn" class="tk">Korpus yuklanmoqda...</span>
   <div class="trk"><div id="yuklash-chiziq" style="width:3%;background:var(--accent)"></div></div></div></div>
 
 <aside class="sb">
-  <a class="sb-logo" href="#bosh">Kosinus<b>Tahlil</b></a>
-  <div class="sb-sarlavha">ASOSIY MENYU</div>
+  <a class="sb-logo" id="sb-logo" href="https://umidaoqmirzayeva.github.io/korpus-tizimi/">Korpus<b>Tahlil</b></a>
+  <div class="sb-sarlavha">KORPUS TAHLIL</div>
+  <nav class="menyu" id="korpus-menyu"></nav>
+  <div class="sb-sarlavha">KOSINUS O'XSHASHLIK</div>
   <nav class="menyu" id="menyu"></nav>
   <details>
     <summary><svg class="i" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Sozlamalar</summary>
@@ -180,7 +182,7 @@ details.ochiladi > div{padding:0 16px 16px}
 <div class="asosiy">
   <header class="topbar">
     <button class="burger" id="burger" aria-label="Menyu"><svg class="i" viewBox="0 0 24 24" style="width:22px;height:22px"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-    <div class="o"><b>KOMPYUTER LINGVISTIKASI</b><span id="top-info"></span></div>
+    <div class="o"><b>KORPUS LINGVISTIKASI</b><span id="top-info"></span></div>
   </header>
   <div class="ichki">
     <div class="yolbar"><span id="yol"></span>
@@ -472,6 +474,8 @@ const IK = {
   ogoh: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/>',
   toza: '<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
   grafik: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  havola: '<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
 };
 const ik = n => `<svg class="i" viewBox="0 0 24 24">${IK[n]}</svg>`;
 const boxS = (m, i) => `<div class="box-s">${i ? ik(i) : ""}${m}</div>`;
@@ -580,14 +584,20 @@ async function fayldanMatn(fayl) {
    7. SAHIFALAR
    ===================================================================== */
 const SAHIFALAR = {
-  bosh:     ["uy", "Bosh sahifa", "umumiy ma'lumot va tezkor solishtirish"],
+  bosh:     ["foiz", "Umumiy ko'rinish", "kosinus o'xshashlik: umumiy ma'lumot va tezkor solishtirish"],
   ikki:     ["ikki", "Ikki matn", "ikki matnning kosinus o'xshashligi"],
   plagiat:  ["plagiat", "Antiplagiat", "matnni ko'plab fayllar bilan solishtirish"],
   gaplar:   ["panjara", "Gaplar xaritasi", "gaplar darajasidagi o'xshashlik"],
-  indeks:   ["baza", "Indekslash", "korpus indeksi, konkordans va qidiruv"],
+  indeks:   ["baza", "Indeks va konkordans", "lemma va so'z shakli indeksi, konkordans, qidiruv"],
   sinonim:  ["kitob", "Sinonimlar", "sinonimlar lug'atini tahrirlash"],
   tuzatish: ["kalit", "Lemma tuzatish", "lemmatizator xatolarini tuzatish"],
 };
+// korpus-tizimi ichida (…/korpus-tizimi/kosinus/) ochilsa — qo'shni faylga, alohida saytda — internet manziliga
+const KORPUS_URL = /\/kosinus\/(index\.html)?$/.test(location.pathname) ? "../index.html"
+                                                                          : "https://umidaoqmirzayeva.github.io/korpus-tizimi/";
+const KORPUS_MENYU = [["uy", "Bosh sahifa", "vBosh"], ["qidiruv", "Qidiruv", "vQidiruv"], ["hash", "Tokenlar", "vToken"],
+  ["baza", "Indekslash", "vIndeks"], ["grafik", "TF-IDF", "vTfidf/tiKalitV"], ["havola", "N-gram", "vNgram/ng1"],
+  ["papka", "Hujjatlar", "vKorpus"], ["info", "Metama'lumot", "vMeta"]];
 const ngNomi = s => ({ "1": "unigramma", "2": "bigramma", "12": "uni + bigramma" })[s.ngram];
 
 function sahifaBosh(el) {
@@ -919,9 +929,12 @@ function chiz() {
   const kalit = (location.hash.slice(1) || "bosh");
   const sahifa = SAHIFALAR[kalit] ? kalit : "bosh", [, nomi, izoh] = SAHIFALAR[sahifa];
   $("menyu").innerHTML = Object.entries(SAHIFALAR).map(([k, [i, n]]) => `<a href="#${k}" class="${k === sahifa ? "on" : ""}">${ik(i)}${n}</a>`).join("");
-  $("yol").innerHTML = `${ik("uy")} <a href="#bosh" style="color:inherit;text-decoration:none">Bosh sahifa</a>` + (sahifa !== "bosh" ? ` <span class="s">/</span> <span class="s">${nomi}</span>` : "");
+  $("sb-logo").href = KORPUS_URL;
+  $("korpus-menyu").innerHTML = KORPUS_MENYU.map(([i, n, h]) => `<a href="${KORPUS_URL}#${h}">${ik(i)}${n}</a>`).join("");
+  $("yol").innerHTML = `${ik("uy")} <a href="${KORPUS_URL}" style="color:inherit;text-decoration:none">Bosh sahifa</a> <span class="s">/</span> ` +
+    `<a href="#bosh" style="color:inherit;text-decoration:none">Kosinus o'xshashlik</a>` + (sahifa !== "bosh" ? ` <span class="s">/</span> <span class="s">${nomi}</span>` : "");
   $("sarlavha").innerHTML = `${nomi}<small>${izoh}</small>`;
-  document.title = nomi + " — Kosinus Tahlil";
+  document.title = nomi + " — Kosinus o'xshashlik";
   document.body.classList.remove("menyu-ochiq");
   FUNKSIYA[sahifa]($("sahifa"));
 }
